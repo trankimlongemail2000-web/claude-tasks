@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-18",
+  "updated": "2026-12-18T05:35:21Z",
   "projects": [
     {
       "id": "trang-bot",
@@ -177,9 +177,23 @@
           "status": "todo"
         },
         {
+          "title": "Đo đường xin vào nhóm có câu hỏi",
+          "status": "todo"
+        },
+        {
           "title": "Tự động kết bạn 30 người/ngày",
           "status": "done",
           "doneAt": "2026-12-18"
+        },
+        {
+          "title": "Quét nhóm nghề Kon Tum tìm người kết bạn",
+          "status": "done",
+          "doneAt": "2026-12-18"
+        },
+        {
+          "title": "Nick phụ nhận quản trị nhóm",
+          "status": "done",
+          "doneAt": "2026-12-17"
         }
       ]
     }
