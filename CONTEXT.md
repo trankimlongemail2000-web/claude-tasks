@@ -43,14 +43,22 @@ Chưa dự án nào có repo riêng cho Đăng bài/Website/Nhóm theo nghĩa "d
 - Cỡ nhỏ: tên dự án, số việc còn, x/y xong, hàng nút ‹ › đổi dự án (to, có nền).
 - Cỡ vừa: tên + ‹ › + ↻, mục tiêu (hoặc "Chưa đặt mục tiêu"), số việc còn, thanh + x/y xong. Không có danh sách task.
 - Cỡ lớn trở lên: + danh sách task (đang làm ◐, chưa làm ○, xong ✓), nút ‹ › đổi dự án (44x36, có nền) cạnh tên; mũi tên lật trang nhỏ trên dòng tiêu đề danh sách do app tự vẽ, không chỉnh cỡ được. Cỡ rất lớn có thêm bảng "Các dự án".
-- Chạm 2 lần (trong 20 giây) vào task chưa làm → POST `https://tasks.laptopkontum.com/run` `{project, title}`.
+- Chạm vào task chưa làm → mở Safari `https://tasks.laptopkontum.com/run?project=..&title=..` → trang xác nhận của runner → bấm "Chạy".
+  KHÔNG cho widget tự fetch/POST trong action: trên iPhone lệnh đó treo mãi và làm kẹt MỌI nút (lỗi 18/12, kể cả nút ‹ ›).
+  Bấm tên dự án → mở link phiên chat trong ô `chat` của tasks.json (nếu có).
   Lần chạm 1: tiêu đề danh sách đổi thành "Chạm lần nữa để chạy", task tô xanh. Sau lần 2: "Đã gửi cho máy tính". Runner chưa cài thì báo lỗi.
 - Màu: xanh rêu đậm, thanh xanh bạc hà (Long chê đỏ).
 - Bản dựng widget nằm ở `.widget/` (gitignore). Sửa widget: đọc artifact "Task Claude Code" trên claude.ai rồi dùng skill iphone-widget-builder.
 - Mở thẳng phiên Claude Code cũ với tin nhắn điền sẵn: app Claude KHÔNG hỗ trợ (link phiên cũ không nhận `q`;
   `claude.ai/code/new?q=` chỉ mở phiên mới). Vì vậy chọn hướng runner.
 
-## Runner (`runner/server.js`) — CHƯA CÀI
+## Runner (`runner/server.js`) — ĐÃ CÀI, CHẠY (18/12)
+- Tự chạy khi bật máy: Task Scheduler `claude-tasks-runner` → node server.js, nghe 127.0.0.1:8787.
+- Cloudflare: tunnel `trang-bot` (quản lý trên dashboard, cloudflared chạy service bằng token) có route
+  `tasks.laptopkontum.com` → `http://127.0.0.1:8787` (thêm 18/12; trước đó hostname rơi sang Vercel, lệnh đi lạc).
+- GET /run = trang xác nhận, POST /run-form = chạy (từ trang), POST /run = JSON (giữ cho tương thích).
+- Runner dùng bản clone RIÊNG `C:\Users\Admin\.claude-tasks-runner` (tự clone), không đụng thư mục claude-tasks dùng chung;
+  commit với `-c user.name=Claude` vì máy chưa có git user. Log chỉ ghi khi chạy/lỗi, không ghi lệnh bị từ chối.
 - Long bấm đúp `C:\Users\Admin\trang-bot\cai-task-runner.cmd` → clone repo về `C:\Users\Admin\claude-tasks` →
   mở Claude Code làm theo `runner/SETUP.md` (thêm hostname `tasks.laptopkontum.com` vào named tunnel của trang-bot →
   `http://localhost:8787`, lấy cấu hình Telegram có sẵn ở fb-cdp làm biến môi trường, tự chạy khi bật máy, kiểm tra).
@@ -67,6 +75,5 @@ Chưa dự án nào có repo riêng cho Đăng bài/Website/Nhóm theo nghĩa "d
 - Kênh giao tiếp gián tiếp: thêm task vào `tasks.json` (phiên dự án đọc khi bắt đầu) hoặc qua runner.
 
 ## Việc còn mở
-1. Long chạy `cai-task-runner.cmd`, duyệt các bước trong cửa sổ đó.
-2. Kiểm tra runner: chạm 2 lần một task trên widget → Telegram "▶️ Bắt đầu".
-3. Long đặt `goal` cho từng dự án và rà task Đăng bài/Website.
+1. Kiểm tra runner từ iPhone: chạm 1 task trên widget → trang xác nhận → Chạy → Telegram "▶️ Bắt đầu".
+2. Long đặt `goal` cho từng dự án và rà task Đăng bài/Website.
