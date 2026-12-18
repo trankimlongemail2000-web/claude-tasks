@@ -1,9 +1,9 @@
 {
-  "updated": "2026-12-18T03:45:00Z",
+  "updated": "2026-12-18T04:02:24Z",
   "projects": [
     {
       "id": "trang-bot",
-      "name": "trang-bot",
+      "name": "Bot Page",
       "goal": "Nâng cấp cách bot trả lời khách theo phản hồi thực tế",
       "due": "",
       "tasks": [
@@ -40,7 +40,7 @@
     },
     {
       "id": "dang-bai",
-      "name": "Đăng bài",
+      "name": "Đăng bài & Chatbot",
       "goal": "",
       "due": "",
       "tasks": [
@@ -100,10 +100,28 @@
     },
     {
       "id": "nhom-sua-chua",
-      "name": "Nhóm hỗ trợ sửa chữa",
+      "name": "Nhóm sửa chữa",
       "goal": "",
       "due": "",
-      "tasks": []
+      "tasks": [
+        {
+          "title": "Đăng bài hữu ích mỗi ngày lên nhóm",
+          "status": "todo"
+        },
+        {
+          "title": "Trả lời bài thành viên (duyệt Telegram)",
+          "status": "todo"
+        },
+        {
+          "title": "Mời bạn đã nhận lời vào nhóm",
+          "status": "todo"
+        },
+        {
+          "title": "Tự động kết bạn 30 người/ngày",
+          "status": "done",
+          "doneAt": "2026-12-18"
+        }
+      ]
     }
   ]
 }

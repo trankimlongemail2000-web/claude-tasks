@@ -19,13 +19,17 @@ Repo public: không ghi tiền, khách hàng, số điện thoại, token, mật
 | `runner/` | repo này, chạy trên máy tính Long | nhận lệnh "làm task" từ widget, giao cho Claude Code |
 | Quy tắc tick | mục "Đồng bộ task lên widget — BẮT BUỘC" trong CLAUDE.md từng dự án | Claude Code tự cập nhật tasks.json |
 
-## Dự án và thư mục
-| id | Tên | Thư mục trên máy | Ghi chú |
+## Dự án, thư mục và phiên (chốt 18/12)
+Mỗi dự án = 1 id (không đổi) = 1 thư mục = 1 phiên Claude Code. Tên phiên = tên dự án trên widget.
+| id | Tên (widget + phiên) | Thư mục trên máy | Ghi chú |
 |---|---|---|---|
-| `trang-bot` | trang-bot | `C:\Users\Admin\trang-bot` | chatbot trả lời trên **Page** (Meta API). ĐÃ XONG phần dựng; còn lại chỉ là theo phản hồi thật để nâng cách trả lời |
-| `dang-bai` | Đăng bài | `C:\Users\Admin\fb-cdp` | đăng bài nhóm Facebook **và** bot trả lời tin nhắn trong fb-cdp. Mọi task ở fb-cdp ghi vào id này, KHÔNG ghi vào `trang-bot` |
-| `website` | Website | `C:\Users\Admin\laptop-site` | laptopkontum.com + phòng web |
-| `nhom-sua-chua` | Nhóm hỗ trợ sửa chữa | tạm chung `laptop-site` | Long muốn tách sang `C:\Users\Admin\nhom-sua-chua` (đã dặn trong CLAUDE.md của laptop-site). Chưa có task |
+| `trang-bot` | Bot Page | `C:\Users\Admin\trang-bot` | chatbot trả lời trên **Page** (Meta API). ĐÃ XONG phần dựng; còn lại chỉ là theo phản hồi thật để nâng cách trả lời |
+| `dang-bai` | Đăng bài & Chatbot | `C:\Users\Admin\fb-cdp` | đăng bài nhóm Facebook **và** chatbot trả lời tin nhắn nick cá nhân. Mọi task ở fb-cdp ghi vào id này, KHÔNG ghi vào `trang-bot` |
+| `website` | Website | `C:\Users\Admin\laptop-site` | laptopkontum.com + phòng web. KHÔNG còn chứa việc của nhóm |
+| `nhom-sua-chua` | Nhóm sửa chữa | `C:\Users\Admin\fb-page` | quản lý nhóm FB "Hỗ Trợ Sửa Lỗi Máy Tính Kon Tum": kết bạn, tìm khách, đăng bài nhóm. Bỏ ý định tách sang thư mục `nhom-sua-chua` |
+
+Đổi tên chỉ đổi tên hiển thị (`name`, tên phiên). id giữ nguyên vì CLAUDE.md các dự án, `runner/folders.json` và widget đều dùng id.
+Phiên claude-tasks ("Tiện ích Task Iphone") lo repo này, widget và runner; điều phối 4 phiên dự án.
 
 Chưa dự án nào có repo riêng cho Đăng bài/Website/Nhóm theo nghĩa "dự án mới"; chưa có `goal` (Long sẽ đặt).
 
