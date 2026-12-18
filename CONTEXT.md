@@ -20,7 +20,7 @@ Repo public: không ghi tiền, khách hàng, số điện thoại, token, mật
 | Quy tắc tick | mục "Đồng bộ task lên widget — BẮT BUỘC" trong CLAUDE.md từng dự án | Claude Code tự cập nhật tasks.json |
 
 ## Dự án, thư mục và phiên (chốt 18/12)
-Mỗi dự án = 1 id (không đổi) = 1 thư mục = 1 phiên Claude Code. Tên phiên = tên dự án trên widget.
+Mỗi dự án = 1 id (không đổi) = 1 thư mục = 1 phiên Claude Code. CLAUDE.md của cả 4 thư mục đã có mục "Đồng bộ task lên widget" (18/12). Tên phiên = tên dự án trên widget.
 | id | Tên (widget + phiên) | Thư mục trên máy | Ghi chú |
 |---|---|---|---|
 | `trang-bot` | Bot Page | `C:\Users\Admin\trang-bot` | chatbot trả lời trên **Page** (Meta API). ĐÃ XONG phần dựng; còn lại chỉ là theo phản hồi thật để nâng cách trả lời |
@@ -70,4 +70,3 @@ Chưa dự án nào có repo riêng cho Đăng bài/Website/Nhóm theo nghĩa "d
 1. Long chạy `cai-task-runner.cmd`, duyệt các bước trong cửa sổ đó.
 2. Kiểm tra runner: chạm 2 lần một task trên widget → Telegram "▶️ Bắt đầu".
 3. Long đặt `goal` cho từng dự án và rà task Đăng bài/Website.
-4. Bot Page, Nhóm sửa chữa: thêm mục đồng bộ vào CLAUDE.md của trang-bot và fb-page (chờ Long duyệt trong từng phiên).
