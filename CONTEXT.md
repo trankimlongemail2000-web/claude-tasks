@@ -40,13 +40,13 @@ Chưa dự án nào có repo riêng cho Đăng bài/Website/Nhóm theo nghĩa "d
   (kiem-web.js:68 bắt mọi dòng `Disallow: /`). Cloudflare có thể trả khác cho Googlebot — chưa chắc chắn hẳn.
 
 ## Widget — hành vi hiện tại
-- Cỡ nhỏ: tên dự án, số việc còn, x/y xong, thanh tiến độ, nút ">" đổi dự án.
-- Cỡ vừa: tên + ">" + ↻, mục tiêu (hoặc "Chưa đặt mục tiêu"), số việc còn, thanh + x/y xong. Không có danh sách task.
-- Cỡ lớn trở lên: + danh sách task (đang làm ◐, chưa làm ○, xong ✓), lật trang ‹ ›. Cỡ rất lớn có thêm bảng "Các dự án".
+- Cỡ nhỏ: tên dự án, số việc còn, x/y xong, hàng nút ‹ › đổi dự án (to, có nền).
+- Cỡ vừa: tên + ‹ › + ↻, mục tiêu (hoặc "Chưa đặt mục tiêu"), số việc còn, thanh + x/y xong. Không có danh sách task.
+- Cỡ lớn trở lên: + danh sách task (đang làm ◐, chưa làm ○, xong ✓), nút ‹ › đổi dự án (44x36, có nền) cạnh tên; mũi tên lật trang nhỏ trên dòng tiêu đề danh sách do app tự vẽ, không chỉnh cỡ được. Cỡ rất lớn có thêm bảng "Các dự án".
 - Chạm 2 lần (trong 20 giây) vào task chưa làm → POST `https://tasks.laptopkontum.com/run` `{project, title}`.
-  Hiện "Đã gửi cho máy tính". Runner chưa cài thì báo lỗi.
+  Lần chạm 1: tiêu đề danh sách đổi thành "Chạm lần nữa để chạy", task tô xanh. Sau lần 2: "Đã gửi cho máy tính". Runner chưa cài thì báo lỗi.
 - Màu: xanh rêu đậm, thanh xanh bạc hà (Long chê đỏ).
-- Long đã yêu cầu nhưng CHƯA làm được (vướng giới hạn kiểm tra widget): nút ‹ › to hơn có nền riêng + nút về dự án trước.
+- Bản dựng widget nằm ở `.widget/` (gitignore). Sửa widget: đọc artifact "Task Claude Code" trên claude.ai rồi dùng skill iphone-widget-builder.
 - Mở thẳng phiên Claude Code cũ với tin nhắn điền sẵn: app Claude KHÔNG hỗ trợ (link phiên cũ không nhận `q`;
   `claude.ai/code/new?q=` chỉ mở phiên mới). Vì vậy chọn hướng runner.
 
@@ -70,5 +70,4 @@ Chưa dự án nào có repo riêng cho Đăng bài/Website/Nhóm theo nghĩa "d
 1. Long chạy `cai-task-runner.cmd`, duyệt các bước trong cửa sổ đó.
 2. Kiểm tra runner: chạm 2 lần một task trên widget → Telegram "▶️ Bắt đầu".
 3. Long đặt `goal` cho từng dự án và rà task Đăng bài/Website.
-4. Làm lại nút ‹ › to hơn + nút dự án trước trên widget.
-5. Tách Nhóm hỗ trợ sửa chữa sang thư mục riêng.
+4. Bot Page, Nhóm sửa chữa: thêm mục đồng bộ vào CLAUDE.md của trang-bot và fb-page (chờ Long duyệt trong từng phiên).
