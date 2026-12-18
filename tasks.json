@@ -57,55 +57,16 @@
     {
       "id": "dang-bai",
       "name": "Đăng bài & Chatbot",
-      "goal": "Chatbot hỏi chủ trước khi rep, sửa lỗi Page",
+      "goal": "Bot rep đúng xưng hô, hỏi chủ trước khi rep",
       "due": "",
       "tasks": [
         {
-          "title": "Bật lại bot rep, theo dõi xưng hô + hỏi Telegram",
-          "status": "todo"
-        },
-        {
-          "title": "Sửa đăng fanpage: nút Tiếp không bấm được",
-          "status": "todo"
-        },
-        {
-          "title": "Sửa lỗi cuonDom is not defined (quet-hop-thu)",
-          "status": "todo"
-        },
-        {
-          "title": "Cài cloudflared service (lệnh không có trong PATH)",
-          "status": "todo"
-        },
-        {
-          "title": "check-posted --tat-ca: lấy permalink, ghi phu-song.jsonl",
-          "status": "todo"
-        },
-        {
-          "title": "Đo picker lượt 2 có hàng tick sẵn không",
-          "status": "todo"
-        },
-        {
-          "title": "Đo 9 nhóm URL chữ có tự đổi sang ID số không",
-          "status": "todo"
-        },
-        {
-          "title": "Kiểm nhóm 518307738271541 (87.300 tv) còn sống không",
-          "status": "todo"
-        },
-        {
-          "title": "Tìm vì sao 2 nhóm mạnh nhất không hiện trong picker",
-          "status": "todo"
-        },
-        {
-          "title": "Long chốt: 4 tên thư mục máy tự mâu thuẫn",
-          "status": "todo"
-        },
-        {
-          "title": "Long chốt: thư mục Dell Latitude 5400 lẫn ảnh Acer",
+          "title": "Kiểm tra bot rep: xưng hô + hỏi chủ qua Telegram",
           "status": "todo"
         }
       ],
-      "chat": "https://claude.ai/code/session_01JvsivDRjBkKBu6qYwSBBUp"
+      "chat": "https://claude.ai/code/session_01JvsivDRjBkKBu6qYwSBBUp",
+      "updated": "2026-12-18"
     },
     {
       "id": "website",
