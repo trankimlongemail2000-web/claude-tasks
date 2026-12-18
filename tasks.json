@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-18T06:21:11Z",
+  "updated": "2026-12-18T07:11:34Z",
   "projects": [
     {
       "id": "trang-bot",
@@ -51,7 +51,8 @@
           "status": "done",
           "doneAt": "2026-12-11"
         }
-      ]
+      ],
+      "chat": "https://claude.ai/code/session_01JvsivELTTTmGN694Yx4J7D"
     },
     {
       "id": "dang-bai",
@@ -172,7 +173,8 @@
           "status": "done",
           "doneAt": "2026-12-16"
         }
-      ]
+      ],
+      "chat": "https://claude.ai/code/session_012WNUcfMcout7Ts1C5iJbxg"
     },
     {
       "id": "nhom-sua-chua",
@@ -211,7 +213,8 @@
           "status": "done",
           "doneAt": "2026-12-17"
         }
-      ]
+      ],
+      "chat": "https://claude.ai/code/session_01JvsivDWCp3uwFNLNvQJZ7K"
     }
   ]
 }
