@@ -48,6 +48,9 @@ Chưa dự án nào có repo riêng cho Đăng bài/Website/Nhóm theo nghĩa "d
   Bấm tên dự án → mở link phiên chat trong ô `chat` của tasks.json (nếu có).
   Lần chạm 1: tiêu đề danh sách đổi thành "Chạm lần nữa để chạy", task tô xanh. Sau lần 2: "Đã gửi cho máy tính". Runner chưa cài thì báo lỗi.
 - Màu: xanh rêu đậm, thanh xanh bạc hà (Long chê đỏ).
+- **Sau MỖI lần đăng bản widget mới: Long phải mở widget đó 1 lần trong app Claude trên iPhone** (Artifacts → bấm vào widget).
+  Chưa mở thì widget trên Màn hình chính bấm nút nào cũng treo (hiện thanh xám chờ mãi). Lỗi này mất cả buổi 18/12 mới tìm ra:
+  không phải do code, mạng hay runner. Widget mới tạo cũng phải mở 1 lần trong app thì mới hiện trong Edit Widget.
 - Bản dựng widget nằm ở `.widget/` (gitignore). Sửa widget: đọc artifact "Task Claude Code" trên claude.ai rồi dùng skill iphone-widget-builder.
 - Mở thẳng phiên Claude Code cũ với tin nhắn điền sẵn: app Claude KHÔNG hỗ trợ (link phiên cũ không nhận `q`;
   `claude.ai/code/new?q=` chỉ mở phiên mới). Vì vậy chọn hướng runner.
