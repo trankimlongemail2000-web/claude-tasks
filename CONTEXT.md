@@ -45,8 +45,9 @@ Chưa dự án nào có repo riêng cho Đăng bài/Website/Nhóm theo nghĩa "d
 - Cỡ nhỏ: tên dự án, số việc còn, x/y xong, hàng nút ‹ › đổi dự án (to, có nền).
 - Cỡ vừa: tên + ‹ › + ↻, mục tiêu (hoặc "Chưa đặt mục tiêu"), số việc còn, thanh + x/y xong. Không có danh sách task.
 - Cỡ lớn trở lên: + danh sách task (đang làm ◐, chưa làm ○, xong ✓), nút ‹ › đổi dự án (44x36, có nền) cạnh tên; mũi tên lật trang nhỏ trên dòng tiêu đề danh sách do app tự vẽ, không chỉnh cỡ được. Cỡ rất lớn có thêm bảng "Các dự án".
-- Chạm 2 lần (trong 20 giây) vào task chưa làm → widget POST `https://tasks.laptopkontum.com/run` `{project, title}`.
-  (Runner vẫn có trang xác nhận GET /run để mở bằng Safari nếu cần.)
+- Chạm vào task chưa xong → mở thẳng app Claude ở phiên của dự án (link ô `chat`). Widget KHÔNG gọi mạng khi bấm:
+  bản có action fetch/POST (chạm 2 lần gửi lệnh tới runner, bản 6 và 9) treo mãi trên iPhone và kẹt mọi nút.
+  Runner + trang xác nhận GET /run vẫn chạy, mở bằng Safari nếu cần. Bản dựng widget mới nhất: `.widget10/`.
   Bấm tên dự án → mở link phiên chat trong ô `chat` của tasks.json (nếu có).
   Lần chạm 1: tiêu đề danh sách đổi thành "Chạm lần nữa để chạy", task tô xanh. Sau lần 2: "Đã gửi cho máy tính". Runner chưa cài thì báo lỗi.
 - Màu: xanh rêu đậm, thanh xanh bạc hà (Long chê đỏ).
