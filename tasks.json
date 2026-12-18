@@ -1,18 +1,22 @@
 {
-  "updated": "2026-12-18T03:10:00Z",
+  "updated": "2026-12-18T03:20:00Z",
   "projects": [
     {
       "id": "trang-bot",
       "name": "trang-bot",
-      "goal": "Bot trả lời tin nhắn page qua Meta API",
-      "due": "2026-12-31",
+      "goal": "Nâng cấp cách bot trả lời khách theo phản hồi thực tế",
+      "due": "",
       "tasks": [
-        { "title": "Thêm laptopkontum.com vào Cloudflare", "status": "todo" },
-        { "title": "Dựng named tunnel Cloudflare cho bot", "status": "todo" },
-        { "title": "Nối webhook Meta vào bot", "status": "todo" },
-        { "title": "Tự chuyển sang OpenRouter khi hết hạn mức", "status": "todo" },
+        { "title": "Theo dõi hội thoại thật, ghi lại chỗ bot trả lời chưa tốt", "status": "doing" },
+        { "title": "Thêm laptopkontum.com vào Cloudflare", "status": "done", "doneAt": "2026-12-18" },
+        { "title": "Dựng named tunnel Cloudflare cho bot", "status": "done", "doneAt": "2026-12-18" },
+        { "title": "Nối webhook Meta vào bot", "status": "done", "doneAt": "2026-12-18" },
+        { "title": "Tự chuyển sang OpenRouter khi hết hạn mức", "status": "done", "doneAt": "2026-12-18" },
         { "title": "Tạo repo trang-bot", "status": "done", "doneAt": "2026-12-18" }
       ]
-    }
+    },
+    { "id": "dang-bai", "name": "Đăng bài", "goal": "", "due": "", "tasks": [] },
+    { "id": "website", "name": "Website", "goal": "", "due": "", "tasks": [] },
+    { "id": "nhom-sua-chua", "name": "Nhóm hỗ trợ sửa chữa", "goal": "", "due": "", "tasks": [] }
   ]
 }
