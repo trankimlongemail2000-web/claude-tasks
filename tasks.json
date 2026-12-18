@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-18T07:17:17Z",
+  "updated": "2026-12-18T07:28:41.862Z",
   "projects": [
     {
       "id": "trang-bot",
@@ -114,14 +114,6 @@
       "due": "",
       "tasks": [
         {
-          "title": "Sửa kiem-web.js: chỉ xét nhóm User-agent * và Googlebot",
-          "status": "todo"
-        },
-        {
-          "title": "kiem-web ghi nội dung robots.txt vào chi tiết lỗi",
-          "status": "todo"
-        },
-        {
           "title": "Lấy bảng truy vấn × trang từ Search Console",
           "status": "todo"
         },
@@ -132,6 +124,16 @@
         {
           "title": "Cài Meta Pixel (chờ anh Long gửi Pixel ID)",
           "status": "todo"
+        },
+        {
+          "title": "Sửa kiem-web.js: chỉ xét nhóm User-agent * và Googlebot",
+          "status": "done",
+          "doneAt": "2026-12-18"
+        },
+        {
+          "title": "kiem-web ghi nội dung robots.txt vào chi tiết lỗi",
+          "status": "done",
+          "doneAt": "2026-12-18"
         },
         {
           "title": "do-hang.js đã đo đủ 10 từ khoá (có sẵn)",
@@ -162,16 +164,6 @@
           "title": "GA đếm sự kiện mở hộp đặt máy",
           "status": "done",
           "doneAt": "2026-12-17"
-        },
-        {
-          "title": "dong-bo tự đẩy lại deploy hỏng",
-          "status": "done",
-          "doneAt": "2026-12-16"
-        },
-        {
-          "title": "Tên máy trên web bỏ ký hiệu giá",
-          "status": "done",
-          "doneAt": "2026-12-16"
         }
       ],
       "chat": "https://claude.ai/code/session_01JvsivGPvP4XVjBqZzX5e4u"
