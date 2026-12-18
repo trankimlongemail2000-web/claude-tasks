@@ -1,9 +1,9 @@
 {
-  "updated": "2026-12-18T07:11:34Z",
+  "updated": "2026-12-18T07:16:09Z",
   "projects": [
     {
       "id": "trang-bot",
-      "name": "Bot Page",
+      "name": "Chatbot Fanpage",
       "goal": "Nâng cấp cách bot trả lời khách theo phản hồi thực tế",
       "due": "",
       "tasks": [
@@ -104,12 +104,11 @@
           "title": "Long chốt: thư mục Dell Latitude 5400 lẫn ảnh Acer",
           "status": "todo"
         }
-      ],
-      "chat": "https://claude.ai/code/session_014VSXc4Kch2CYUqzn8MkNQ1"
+      ]
     },
     {
       "id": "website",
-      "name": "Website",
+      "name": "Website Laptopkontum.com",
       "goal": "",
       "due": "",
       "tasks": [
@@ -174,7 +173,7 @@
           "doneAt": "2026-12-16"
         }
       ],
-      "chat": "https://claude.ai/code/session_012WNUcfMcout7Ts1C5iJbxg"
+      "chat": "https://claude.ai/code/session_01JvsivGPvP4XVjBqZzX5e4u"
     },
     {
       "id": "nhom-sua-chua",

@@ -23,12 +23,14 @@ Repo public: không ghi tiền, khách hàng, số điện thoại, token, mật
 Mỗi dự án = 1 id (không đổi) = 1 thư mục = 1 phiên Claude Code. CLAUDE.md của cả 4 thư mục đã có mục "Đồng bộ task lên widget" (18/12). Tên phiên = tên dự án trên widget.
 | id | Tên (widget + phiên) | Thư mục trên máy | Ghi chú |
 |---|---|---|---|
-| `trang-bot` | Bot Page | `C:\Users\Admin\trang-bot` | chatbot trả lời trên **Page** (Meta API). ĐÃ XONG phần dựng; còn lại chỉ là theo phản hồi thật để nâng cách trả lời |
+| `trang-bot` | Chatbot Fanpage | `C:\Users\Admin\trang-bot` | chatbot trả lời trên **Page** (Meta API). ĐÃ XONG phần dựng; còn lại chỉ là theo phản hồi thật để nâng cách trả lời |
 | `dang-bai` | Đăng bài & Chatbot | `C:\Users\Admin\fb-cdp` | đăng bài nhóm Facebook **và** chatbot trả lời tin nhắn nick cá nhân. Mọi task ở fb-cdp ghi vào id này, KHÔNG ghi vào `trang-bot` |
-| `website` | Website | `C:\Users\Admin\laptop-site` | laptopkontum.com + phòng web. KHÔNG còn chứa việc của nhóm |
+| `website` | Website Laptopkontum.com | `C:\Users\Admin\laptop-site` | laptopkontum.com + phòng web. KHÔNG còn chứa việc của nhóm |
 | `nhom-sua-chua` | Nhóm sửa chữa | `C:\Users\Admin\fb-page` | quản lý nhóm FB "Hỗ Trợ Sửa Lỗi Máy Tính Kon Tum": kết bạn, tìm khách, đăng bài nhóm. Bỏ ý định tách sang thư mục `nhom-sua-chua` |
 
 Đổi tên chỉ đổi tên hiển thị (`name`, tên phiên). id giữ nguyên vì CLAUDE.md các dự án, `runner/folders.json` và widget đều dùng id.
+18/12 chiều: phiên "Website" (terminal) và "Đăng bài & Chatbot" cũ (Remote Control) được thay bằng 2 phiên Claude Desktop mới cùng thư mục, phiên cũ bàn giao rồi dừng.
+Ô `chat` trong tasks.json = link phiên trên claude.ai/code; đổi phiên thì cập nhật link.
 Phiên claude-tasks ("Tiện ích Task Iphone") lo repo này, widget và runner; điều phối 4 phiên dự án.
 
 Chưa dự án nào có repo riêng cho Đăng bài/Website/Nhóm theo nghĩa "dự án mới"; chưa có `goal` (Long sẽ đặt).
