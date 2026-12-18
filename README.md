@@ -3,6 +3,8 @@
 Một file `tasks.json` do Claude Code cập nhật. Widget trên iPhone đọc file này qua
 `https://raw.githubusercontent.com/trankimlongemail2000-web/claude-tasks/main/tasks.json`.
 
+**Đọc `CONTEXT.md` trước** — bối cảnh đầy đủ: mục tiêu, dự án ↔ thư mục, widget, runner, việc còn mở.
+
 **Repo này public: không ghi tiền, khách hàng, số điện thoại, token, mật khẩu hay địa chỉ nội bộ vào task.**
 
 ## Định dạng
