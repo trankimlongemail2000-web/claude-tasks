@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-18T04:02:24Z",
+  "updated": "2026-12-18T04:04:50Z",
   "projects": [
     {
       "id": "trang-bot",
@@ -93,8 +93,52 @@
           "status": "todo"
         },
         {
-          "title": "Thêm 4 từ khoá sửa chữa/macbook/gaming vào do-hang.js",
+          "title": "Đo lại bài AI + sự kiện mo_dat_hang (~31/12)",
           "status": "todo"
+        },
+        {
+          "title": "Cài Meta Pixel (chờ anh Long gửi Pixel ID)",
+          "status": "todo"
+        },
+        {
+          "title": "do-hang.js đã đo đủ 10 từ khoá (có sẵn)",
+          "status": "done",
+          "doneAt": "2026-12-18"
+        },
+        {
+          "title": "Cloudflare mở cho bot AI, robots.txt sạch",
+          "status": "done",
+          "doneAt": "2026-12-17"
+        },
+        {
+          "title": "llms.txt cho trợ lý AI (sinh mỗi lần build)",
+          "status": "done",
+          "doneAt": "2026-12-17"
+        },
+        {
+          "title": "3 bài hỏi–đáp cho trợ lý AI",
+          "status": "done",
+          "doneAt": "2026-12-17"
+        },
+        {
+          "title": "Trang lọc máy gọn: nhu cầu + giá",
+          "status": "done",
+          "doneAt": "2026-12-17"
+        },
+        {
+          "title": "GA đếm sự kiện mở hộp đặt máy",
+          "status": "done",
+          "doneAt": "2026-12-17"
+        },
+        {
+          "title": "dong-bo tự đẩy lại deploy hỏng",
+          "status": "done",
+          "doneAt": "2026-12-16"
+        },
+        {
+          "title": "Tên máy trên web bỏ ký hiệu giá",
+          "status": "done",
+          "doneAt": "2026-12-16"
         }
       ]
     },
