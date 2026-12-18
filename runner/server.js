@@ -2,14 +2,17 @@
 // Chạy trên máy tính của Long:  node runner/server.js
 // Không phụ thuộc gói ngoài. Cấu hình bí mật (Telegram) đọc từ biến môi trường, KHÔNG ghi vào repo.
 //   TELEGRAM_BOT_TOKEN, TELEGRAM_CHAT_ID  (tuỳ chọn: không có thì chỉ ghi log)
-//   TASKS_REPO   đường dẫn bản clone của claude-tasks (mặc định: thư mục cha của runner)
+//   TASKS_REPO   bản clone riêng của runner (mặc định: ~/.claude-tasks-runner, tự clone khi chưa có)
 //   PORT         mặc định 8787 (Cloudflare tunnel trỏ hostname vào http://localhost:PORT)
 const http = require("http");
 const fs = require("fs");
 const path = require("path");
 const { spawn, execFileSync } = require("child_process");
 
-const REPO = process.env.TASKS_REPO || path.resolve(__dirname, "..");
+// Bản clone RIÊNG của runner (không dùng thư mục claude-tasks mà các phiên đang sửa: pull --rebase sẽ hỏng khi có file sửa dở).
+const REPO = process.env.TASKS_REPO || path.join(require("os").homedir(), ".claude-tasks-runner");
+const ORIGIN = "https://github.com/trankimlongemail2000-web/claude-tasks.git";
+if (!fs.existsSync(path.join(REPO, ".git"))) execFileSync("git", ["clone", "--quiet", ORIGIN, REPO], { stdio: "inherit" });
 const PORT = +process.env.PORT || 8787;
 const FOLDERS = JSON.parse(fs.readFileSync(path.join(__dirname, "folders.json"), "utf8"));
 const MAX_PER_HOUR = 6;
@@ -19,7 +22,8 @@ let running = null;           // { project, title, started }
 const history = [];           // thời điểm các lần chạy trong 1 giờ qua
 
 const log = (...a) => { const line = new Date().toISOString() + " " + a.join(" "); console.log(line); fs.appendFileSync(LOG, line + "\n"); };
-const git = (...args) => execFileSync("git", ["-C", REPO, ...args], { encoding: "utf8", stdio: ["ignore", "pipe", "pipe"] });
+// Máy chưa đặt user.name/email cho git: khai ngay trong lệnh, không thì commit lỗi.
+const git = (...args) => execFileSync("git", ["-C", REPO, "-c", "user.name=Claude", "-c", "user.email=noreply@anthropic.com", ...args], { encoding: "utf8", stdio: ["ignore", "pipe", "pipe"] });
 
 function readTasks() { git("pull", "--rebase", "--quiet"); return JSON.parse(fs.readFileSync(path.join(REPO, "tasks.json"), "utf8")); }
 function setStatus(projectId, title, status) {
@@ -72,23 +76,58 @@ function runTask(project, title) {
   });
 }
 
+// Kiểm tra rồi giao task. Trả { code, ok, why }.
+function findTask(project, title) {
+  if (typeof project !== "string" || typeof title !== "string" || !FOLDERS[project]) return { code: 400, why: "dự án không hợp lệ" };
+  const t = (readTasks().projects.find(p => p.id === project)?.tasks || []).find(x => x.title === title);
+  if (!t || t.status === "done") return { code: 400, why: "task không có hoặc đã xong" };
+  return { code: 200, ok: true };
+}
+function start(project, title) {
+  const found = findTask(project, title);
+  if (!found.ok) return found;
+  while (history.length && Date.now() - history[0] > 3600e3) history.shift();
+  if (running) return { code: 409, why: "đang chạy task khác: " + running.title };
+  if (history.length >= MAX_PER_HOUR) return { code: 429, why: "quá số lần chạy trong 1 giờ" };
+  setStatus(project, title, "doing");
+  runTask(project, title);
+  return { code: 202, ok: true };
+}
+
+// Trang nhỏ cho điện thoại: widget chỉ mở link (không tự gửi lệnh, vì lệnh gửi từ widget bị treo trên iPhone).
+const esc = s => String(s).replace(/[&<>"']/g, c => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;", "'": "&#39;" })[c]);
+const page = (title, body) => `<!doctype html><html lang="vi"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>${esc(title)}</title><style>body{margin:0;font:17px/1.45 -apple-system,system-ui,sans-serif;background:#1F4A42;color:#fff;padding:28px 20px}
+h1{font-size:22px;margin:0 0 6px}p{margin:0 0 18px;color:#ffffffc7}.t{font-size:19px;font-weight:600;color:#fff;margin:14px 0 24px}
+button{width:100%;height:56px;border:0;border-radius:14px;background:#9FE3C6;color:#10302A;font:600 19px -apple-system,system-ui,sans-serif}</style></head>
+<body>${body}</body></html>`;
+
 http.createServer((req, res) => {
   const reply = (code, obj) => { res.writeHead(code, { "content-type": "application/json" }); res.end(JSON.stringify(obj)); };
-  if (req.method !== "POST" || req.url !== "/run") return reply(404, { ok: false });
+  const html = (code, title, body) => { res.writeHead(code, { "content-type": "text/html; charset=utf-8", "cache-control": "no-store" }); res.end(page(title, body)); };
+  const url = new URL(req.url, "http://x");
+  try {
+    // Mở từ widget: hỏi lại trước khi chạy (link có thể bị mở nhầm hoặc bị xem trước).
+    if (req.method === "GET" && url.pathname === "/run") {
+      const project = url.searchParams.get("project"), title = url.searchParams.get("title");
+      const found = findTask(project, title);
+      if (!found.ok) return html(found.code, "Không chạy được", `<h1>Không chạy được</h1><p>${esc(found.why)}</p>`);
+      return html(200, "Chạy task?", `<h1>Giao cho Claude Code?</h1><p>Dự án ${esc(project)}</p><div class="t">${esc(title)}</div>
+<form method="post" action="/run-form"><input type="hidden" name="project" value="${esc(project)}"><input type="hidden" name="title" value="${esc(title)}">
+<button type="submit">Chạy</button></form>`);
+    }
+  } catch (e) { log("lỗi:", e.message); return html(500, "Lỗi", "<h1>Lỗi trên máy tính</h1><p>Xem runner/runner.log</p>"); }
+  if (req.method !== "POST" || (url.pathname !== "/run" && url.pathname !== "/run-form")) return reply(404, { ok: false });
   let body = "";
   req.on("data", d => { body += d; if (body.length > 2000) req.destroy(); });
   req.on("end", () => {
+    const form = url.pathname === "/run-form";
     try {
-      const { project, title } = JSON.parse(body || "{}");
-      if (typeof project !== "string" || typeof title !== "string" || !FOLDERS[project]) return reply(400, { ok: false, why: "dự án không hợp lệ" });
-      while (history.length && Date.now() - history[0] > 3600e3) history.shift();
-      if (running) return reply(409, { ok: false, why: "đang chạy task khác" });
-      if (history.length >= MAX_PER_HOUR) return reply(429, { ok: false, why: "quá số lần chạy trong 1 giờ" });
-      const t = (readTasks().projects.find(p => p.id === project)?.tasks || []).find(x => x.title === title);
-      if (!t || t.status === "done") return reply(400, { ok: false, why: "task không có hoặc đã xong" });
-      setStatus(project, title, "doing");
-      runTask(project, title);
-      reply(202, { ok: true });
-    } catch (e) { log("lỗi:", e.message); reply(500, { ok: false }); }
+      const a = form ? Object.fromEntries(new URLSearchParams(body)) : JSON.parse(body || "{}");
+      const r = start(a.project, a.title);
+      if (!form) return reply(r.code, r.ok ? { ok: true } : { ok: false, why: r.why });
+      return r.ok ? html(202, "Đã gửi", `<h1>Đã giao cho Claude Code</h1><div class="t">${esc(a.title)}</div><p>Telegram sẽ báo khi bắt đầu và khi xong. Đóng trang này được rồi.</p>`)
+        : html(r.code, "Không chạy được", `<h1>Không chạy được</h1><p>${esc(r.why)}</p>`);
+    } catch (e) { log("lỗi:", e.message); form ? html(500, "Lỗi", "<h1>Lỗi trên máy tính</h1><p>Xem runner/runner.log</p>") : reply(500, { ok: false }); }
   });
 }).listen(PORT, "127.0.0.1", () => log("task runner nghe ở http://127.0.0.1:" + PORT));
