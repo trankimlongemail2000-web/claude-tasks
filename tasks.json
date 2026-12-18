@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-18T07:16:09Z",
+  "updated": "2026-12-18T07:17:17Z",
   "projects": [
     {
       "id": "trang-bot",
@@ -104,7 +104,8 @@
           "title": "Long chốt: thư mục Dell Latitude 5400 lẫn ảnh Acer",
           "status": "todo"
         }
-      ]
+      ],
+      "chat": "https://claude.ai/code/session_01JvsivDRjBkKBu6qYwSBBUp"
     },
     {
       "id": "website",
