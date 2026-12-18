@@ -22,19 +22,34 @@
           "doneAt": "2026-12-18"
         },
         {
-          "title": "Nối webhook Meta vào bot",
+          "title": "Kênh lệnh từ xa qua GitHub (dieu-khien.js)",
           "status": "done",
-          "doneAt": "2026-12-18"
+          "doneAt": "2026-12-12"
+        },
+        {
+          "title": "Log theo ngày, tự đẩy lên nhánh log",
+          "status": "done",
+          "doneAt": "2026-12-12"
+        },
+        {
+          "title": "Biết máy còn/đã bán (/daban, /conhang)",
+          "status": "done",
+          "doneAt": "2026-12-12"
+        },
+        {
+          "title": "Telegram hai chiều: chủ hướng dẫn, bot nhắn khách",
+          "status": "done",
+          "doneAt": "2026-12-12"
         },
         {
           "title": "Tự chuyển sang OpenRouter khi hết hạn mức",
           "status": "done",
-          "doneAt": "2026-12-18"
+          "doneAt": "2026-12-12"
         },
         {
-          "title": "Tạo repo trang-bot",
+          "title": "Nối webhook Meta vào bot",
           "status": "done",
-          "doneAt": "2026-12-18"
+          "doneAt": "2026-12-11"
         }
       ]
     },
