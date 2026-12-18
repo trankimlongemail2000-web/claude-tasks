@@ -1,0 +1,18 @@
+{
+  "updated": "2026-12-18T03:10:00Z",
+  "projects": [
+    {
+      "id": "trang-bot",
+      "name": "trang-bot",
+      "goal": "Bot trả lời tin nhắn page qua Meta API",
+      "due": "2026-12-31",
+      "tasks": [
+        { "title": "Thêm laptopkontum.com vào Cloudflare", "status": "todo" },
+        { "title": "Dựng named tunnel Cloudflare cho bot", "status": "todo" },
+        { "title": "Nối webhook Meta vào bot", "status": "todo" },
+        { "title": "Tự chuyển sang OpenRouter khi hết hạn mức", "status": "todo" },
+        { "title": "Tạo repo trang-bot", "status": "done", "doneAt": "2026-12-18" }
+      ]
+    }
+  ]
+}
