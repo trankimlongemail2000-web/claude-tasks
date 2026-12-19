@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-18T07:28:41.862Z",
+  "updated": "2026-12-19T12:04:53Z",
   "projects": [
     {
       "id": "trang-bot",
@@ -150,6 +150,11 @@
         {
           "title": "Đo đường xin vào nhóm có câu hỏi",
           "status": "todo"
+        },
+        {
+          "title": "Giám sát 24/24, báo lỗi qua Telegram",
+          "status": "done",
+          "doneAt": "2026-12-19"
         },
         {
           "title": "Tự động kết bạn 30 người/ngày",
