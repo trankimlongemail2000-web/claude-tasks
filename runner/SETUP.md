@@ -5,7 +5,7 @@ Cài task runner của repo trankimlongemail2000-web/claude-tasks trên máy nà
 1. Clone (hoặc pull) repo về C:\Users\Admin\claude-tasks.
 2. Đọc runner/server.js và runner/folders.json. Sửa folders.json nếu đường dẫn dự án trên máy khác.
 3. Thêm hostname tasks.laptopkontum.com vào named Cloudflare tunnel đang dùng cho trang-bot,
-   trỏ vào http://localhost:8787 (thêm ingress + DNS route), khởi động lại tunnel.
+   trỏ vào http://localhost:8788 (thêm ingress + DNS route), khởi động lại tunnel.
 4. Lấy TELEGRAM_BOT_TOKEN và TELEGRAM_CHAT_ID từ cấu hình Telegram đang có trong C:\Users\Admin\fb-cdp
    (telegram.json hoặc .env), đặt thành biến môi trường cho runner. KHÔNG ghi token vào repo claude-tasks.
 5. Cho runner tự chạy khi bật máy (Task Scheduler hoặc cách trang-bot đang dùng), rồi chạy ngay.

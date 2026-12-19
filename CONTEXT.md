@@ -59,15 +59,15 @@ Chưa dự án nào có repo riêng cho Đăng bài/Website/Nhóm theo nghĩa "d
   `claude.ai/code/new?q=` chỉ mở phiên mới). Vì vậy chọn hướng runner.
 
 ## Runner (`runner/server.js`) — ĐÃ CÀI, CHẠY (18/12)
-- Tự chạy khi bật máy: Task Scheduler `claude-tasks-runner` → node server.js, nghe 127.0.0.1:8787.
+- Tự chạy khi bật máy: Task Scheduler `claude-tasks-runner` → node server.js, nghe 127.0.0.1:8788.
 - Cloudflare: tunnel `trang-bot` (quản lý trên dashboard, cloudflared chạy service bằng token) có route
-  `tasks.laptopkontum.com` → `http://127.0.0.1:8787` (thêm 18/12; trước đó hostname rơi sang Vercel, lệnh đi lạc).
+  `tasks.laptopkontum.com` → `http://127.0.0.1:8788` (thêm 18/12; trước đó hostname rơi sang Vercel, lệnh đi lạc).
 - GET /run = trang xác nhận, POST /run-form = chạy (từ trang), POST /run = JSON (giữ cho tương thích).
 - Runner dùng bản clone RIÊNG `C:\Users\Admin\.claude-tasks-runner` (tự clone), không đụng thư mục claude-tasks dùng chung;
   commit với `-c user.name=Claude` vì máy chưa có git user. Log chỉ ghi khi chạy/lỗi, không ghi lệnh bị từ chối.
 - Long bấm đúp `C:\Users\Admin\trang-bot\cai-task-runner.cmd` → clone repo về `C:\Users\Admin\claude-tasks` →
   mở Claude Code làm theo `runner/SETUP.md` (thêm hostname `tasks.laptopkontum.com` vào named tunnel của trang-bot →
-  `http://localhost:8787`, lấy cấu hình Telegram có sẵn ở fb-cdp làm biến môi trường, tự chạy khi bật máy, kiểm tra).
+  `http://localhost:8788`, lấy cấu hình Telegram có sẵn ở fb-cdp làm biến môi trường, tự chạy khi bật máy, kiểm tra).
 - Runner: chỉ chạy task có thật và chưa `done`; 1 task một lúc; tối đa 6 lần/giờ; tối đa 45 phút/lần;
   đánh `doing` + push → `claude -c -p` trong thư mục dự án (tiếp phiên gần nhất) → Claude Code tự `done` + push →
   Telegram báo bắt đầu và kết quả. Log: `runner/runner.log` (không commit).

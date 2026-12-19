@@ -3,7 +3,7 @@
 // Không phụ thuộc gói ngoài. Cấu hình bí mật (Telegram) đọc từ biến môi trường, KHÔNG ghi vào repo.
 //   TELEGRAM_BOT_TOKEN, TELEGRAM_CHAT_ID  (tuỳ chọn: không có thì chỉ ghi log)
 //   TASKS_REPO   bản clone riêng của runner (mặc định: ~/.claude-tasks-runner, tự clone khi chưa có)
-//   PORT         mặc định 8787 (Cloudflare tunnel trỏ hostname vào http://localhost:PORT)
+//   PORT         mặc định 8788 (8787 thuộc kho-server.js của fb-cdp) (Cloudflare tunnel trỏ hostname vào http://localhost:PORT)
 const http = require("http");
 const fs = require("fs");
 const path = require("path");
@@ -13,7 +13,7 @@ const { spawn, execFileSync } = require("child_process");
 const REPO = process.env.TASKS_REPO || path.join(require("os").homedir(), ".claude-tasks-runner");
 const ORIGIN = "https://github.com/trankimlongemail2000-web/claude-tasks.git";
 if (!fs.existsSync(path.join(REPO, ".git"))) execFileSync("git", ["clone", "--quiet", ORIGIN, REPO], { stdio: "inherit" });
-const PORT = +process.env.PORT || 8787;
+const PORT = +process.env.PORT || 8788; // 8787 là của kho-server fb-cdp, KHÔNG dùng
 const FOLDERS = JSON.parse(fs.readFileSync(path.join(__dirname, "folders.json"), "utf8"));
 const MAX_PER_HOUR = 6;
 const LOG = path.join(__dirname, "runner.log");
@@ -22,6 +22,8 @@ let running = null;           // { project, title, started }
 const history = [];           // thời điểm các lần chạy trong 1 giờ qua
 
 const log = (...a) => { const line = new Date().toISOString() + " " + a.join(" "); console.log(line); fs.appendFileSync(LOG, line + "\n"); };
+// Báo lỗi vào sổ sự kiện chung (C:\Users\Admin\su-kien-loi) để phiên quản trị xử lý.
+const baoLoi = (moTa, chiTiet = "") => { try { execFileSync("node", [path.join(require("os").homedir(), "su-kien-loi", "bao-loi.js"), "runner", moTa, String(chiTiet).slice(0, 1500)]); } catch {} };
 // Máy chưa đặt user.name/email cho git: khai ngay trong lệnh, không thì commit lỗi.
 const git = (...args) => execFileSync("git", ["-C", REPO, "-c", "user.name=Claude", "-c", "user.email=noreply@anthropic.com", ...args], { encoding: "utf8", stdio: ["ignore", "pipe", "pipe"] });
 
@@ -71,6 +73,7 @@ function runTask(project, title) {
     let state = "?";
     try { const t = (readTasks().projects.find(p => p.id === project)?.tasks || []).find(x => x.title === title); state = t?.status || "?"; } catch {}
     log("xong:", project, "|", title, "| exit", code, "| status", state);
+    if (code !== 0) baoLoi("task chạy lỗi: " + title + " (" + project + ")", "exit " + code + ": " + out.trim().slice(-800));
     telegram(`${state === "done" ? "✅ Xong" : "⚠️ Chưa xong"}: ${title} (${project})\n\n${out.trim().slice(-3000) || "(không có kết quả)"}`);
     running = null;
   });
@@ -116,7 +119,7 @@ http.createServer((req, res) => {
 <form method="post" action="/run-form"><input type="hidden" name="project" value="${esc(project)}"><input type="hidden" name="title" value="${esc(title)}">
 <button type="submit">Chạy</button></form>`);
     }
-  } catch (e) { log("lỗi:", e.message); return html(500, "Lỗi", "<h1>Lỗi trên máy tính</h1><p>Xem runner/runner.log</p>"); }
+  } catch (e) { log("lỗi:", e.message); baoLoi("runner lỗi khi mở trang xác nhận", e.message); return html(500, "Lỗi", "<h1>Lỗi trên máy tính</h1><p>Xem runner/runner.log</p>"); }
   if (req.method !== "POST" || (url.pathname !== "/run" && url.pathname !== "/run-form")) return reply(404, { ok: false });
   let body = "";
   req.on("data", d => { body += d; if (body.length > 2000) req.destroy(); });
@@ -128,6 +131,6 @@ http.createServer((req, res) => {
       if (!form) return reply(r.code, r.ok ? { ok: true } : { ok: false, why: r.why });
       return r.ok ? html(202, "Đã gửi", `<h1>Đã giao cho Claude Code</h1><div class="t">${esc(a.title)}</div><p>Telegram sẽ báo khi bắt đầu và khi xong. Đóng trang này được rồi.</p>`)
         : html(r.code, "Không chạy được", `<h1>Không chạy được</h1><p>${esc(r.why)}</p>`);
-    } catch (e) { log("lỗi:", e.message); form ? html(500, "Lỗi", "<h1>Lỗi trên máy tính</h1><p>Xem runner/runner.log</p>") : reply(500, { ok: false }); }
+    } catch (e) { log("lỗi:", e.message); baoLoi("runner lỗi khi nhận lệnh", e.message); form ? html(500, "Lỗi", "<h1>Lỗi trên máy tính</h1><p>Xem runner/runner.log</p>") : reply(500, { ok: false }); }
   });
 }).listen(PORT, "127.0.0.1", () => log("task runner nghe ở http://127.0.0.1:" + PORT));
