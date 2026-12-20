@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-20",
+  "updated": "2026-12-20T09:59:30.323Z",
   "projects": [
     {
       "id": "trang-bot",
@@ -132,15 +132,27 @@
       "due": "",
       "tasks": [
         {
-          "title": "Lấy bảng truy vấn × trang từ Search Console",
+          "title": "Đo khách bấm đặt máy (GA) + bài AI ~31/12",
           "status": "todo"
         },
         {
-          "title": "Đo lại bài AI + sự kiện mo_dat_hang (~31/12)",
+          "title": "Long chốt: gửi Pixel ID để cài Meta Pixel",
           "status": "todo"
         },
         {
-          "title": "Cài Meta Pixel (chờ anh Long gửi Pixel ID)",
+          "title": "Long chốt: gửi file ~500 khách cũ + Zalo",
+          "status": "todo"
+        },
+        {
+          "title": "Sửa lap-chi-muc thoát lỗi 0xC0000409",
+          "status": "todo"
+        },
+        {
+          "title": "Long chốt: bật 2 bước Google lấy số SC",
+          "status": "todo"
+        },
+        {
+          "title": "Long chốt: tạo TikTok rồi viết kịch bản",
           "status": "todo"
         },
         {
