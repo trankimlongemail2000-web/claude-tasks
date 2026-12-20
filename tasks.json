@@ -61,12 +61,57 @@
       "due": "",
       "tasks": [
         {
+          "title": "Long làm: claude setup-token trước 22/12",
+          "status": "todo"
+        },
+        {
+          "title": "Long chốt: bot tự rep lại khách sau khi hết hạn mức",
+          "status": "todo"
+        },
+        {
           "title": "Kiểm tra bot rep: xưng hô + hỏi chủ qua Telegram",
           "status": "todo"
+        },
+        {
+          "title": "Đăng bài lên Marketplace",
+          "status": "todo"
+        },
+        {
+          "title": "Kiểm tra đăng Page sau bản sửa nút Tiếp",
+          "status": "todo"
+        },
+        {
+          "title": "Thay 2 nhóm kẹt duyệt bằng nhóm xem cao",
+          "status": "todo"
+        },
+        {
+          "title": "Lệnh đăng/đổi chờ bot rep xong, không từ chối",
+          "status": "done",
+          "doneAt": "2026-12-20"
+        },
+        {
+          "title": "Sửa trùng cổng 8787, kho-server ghi lại log",
+          "status": "done",
+          "doneAt": "2026-12-19"
+        },
+        {
+          "title": "Trực lỗi tự động: gãy là Claude tự sửa",
+          "status": "done",
+          "doneAt": "2026-12-18"
+        },
+        {
+          "title": "Đo lại lượt xem nhóm (16 ngày, 16.097 xem)",
+          "status": "done",
+          "doneAt": "2026-12-18"
+        },
+        {
+          "title": "Sửa tên 4 thư mục máy, bỏ máy Dell sai tên",
+          "status": "done",
+          "doneAt": "2026-12-18"
         }
       ],
       "chat": "https://claude.ai/code/session_01JvsivDRjBkKBu6qYwSBBUp",
-      "updated": "2026-12-18"
+      "updated": "2026-12-20"
     },
     {
       "id": "website",
