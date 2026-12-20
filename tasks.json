@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-19T12:04:53Z",
+  "updated": "2026-12-20T09:58:47Z",
   "projects": [
     {
       "id": "trang-bot",
@@ -185,7 +185,7 @@
           "status": "todo"
         },
         {
-          "title": "Trả lời bài thành viên (duyệt Telegram)",
+          "title": "Long chốt: mục tiêu (1000 tv hay số khách hỏi)",
           "status": "todo"
         },
         {
@@ -193,7 +193,19 @@
           "status": "todo"
         },
         {
-          "title": "Đo đường xin vào nhóm có câu hỏi",
+          "title": "Chia sẻ bài nhóm ra nhóm rao vặt Kon Tum",
+          "status": "todo"
+        },
+        {
+          "title": "Long chốt: mã QR vào nhóm ở quầy tiệm",
+          "status": "todo"
+        },
+        {
+          "title": "Trả lời bài thành viên (duyệt Telegram)",
+          "status": "todo"
+        },
+        {
+          "title": "Gắn bao-loi.js vào ket-ban/tim-khach/giam-sat",
           "status": "todo"
         },
         {
