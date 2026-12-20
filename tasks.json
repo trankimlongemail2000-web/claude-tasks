@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-20T09:58:47Z",
+  "updated": "2026-12-20",
   "projects": [
     {
       "id": "trang-bot",
@@ -8,8 +8,20 @@
       "due": "",
       "tasks": [
         {
-          "title": "Theo dõi hội thoại thật, ghi lại chỗ bot trả lời chưa tốt",
+          "title": "Bot tự chạy lại khi chết (chay.cmd không lặp)",
+          "status": "todo"
+        },
+        {
+          "title": "Bot/kênh lệnh lỗi tự báo sổ lỗi (bao-loi.js)",
+          "status": "todo"
+        },
+        {
+          "title": "Theo dõi hội thoại thật, sửa chỗ trả lời kém",
           "status": "doing"
+        },
+        {
+          "title": "Đếm tuần: khách hỏi → hẹn ghé/chuyển chủ",
+          "status": "todo"
         },
         {
           "title": "Thêm laptopkontum.com vào Cloudflare",
