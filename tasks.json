@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-20T09:59:30.323Z",
+  "updated": "2026-12-21T07:13:28Z",
   "projects": [
     {
       "id": "trang-bot",
@@ -201,15 +201,11 @@
     {
       "id": "nhom-sua-chua",
       "name": "Nhóm sửa chữa",
-      "goal": "",
-      "due": "",
+      "goal": "Có khách nhắn hỏi sửa/mua từ nhóm",
+      "due": "2027-02-06",
       "tasks": [
         {
           "title": "Đăng bài hữu ích mỗi ngày lên nhóm",
-          "status": "todo"
-        },
-        {
-          "title": "Long chốt: mục tiêu (1000 tv hay số khách hỏi)",
           "status": "todo"
         },
         {
@@ -229,8 +225,9 @@
           "status": "todo"
         },
         {
-          "title": "Gắn bao-loi.js vào ket-ban/tim-khach/giam-sat",
-          "status": "todo"
+          "title": "Gắn báo lỗi chung vào lịch chạy nền",
+          "status": "done",
+          "doneAt": "2026-12-21"
         },
         {
           "title": "Giám sát 24/24, báo lỗi qua Telegram",
