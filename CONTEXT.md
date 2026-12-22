@@ -83,3 +83,11 @@ Chưa dự án nào có repo riêng cho Đăng bài/Website/Nhóm theo nghĩa "d
 ## Việc còn mở
 1. Kiểm tra runner từ iPhone: chạm 1 task trên widget → trang xác nhận → Chạy → Telegram "▶️ Bắt đầu".
 2. Long đặt `goal` cho từng dự án và rà task Đăng bài/Website.
+
+## App Claude trên máy (đổi 22/12/2026)
+- Chỉ còn MỘT app: bản cài kiểu Squirrel ở `%LOCALAPPDATA%\AnthropicClaude` (19.39161.x). Đã gỡ bản MSIX cũ 2.31226 vì hai app
+  chạy song song, mỗi app một kho phiên riêng nên phiên bị trùng và hiện offline.
+- Hồ sơ 11 phiên Code đã chép sang `%APPDATA%\Claude\claude-code-sessions`, giữ nguyên mã phiên (link `chat` trong tasks.json không đổi).
+- Link `claude://` (HKCU\Software\Classes\claude) trỏ về app mới.
+- Kiểm tra phiên bản app: xem thư mục `app-*` ở trên, KHÔNG dùng `Get-AppxPackage` (22/12 báo nhầm "không cập nhật được" vì vậy).
+- Sao lưu app cũ: `C:\Users\Admin\dieu-phoi\sao-luu-app-claude-cu`.
