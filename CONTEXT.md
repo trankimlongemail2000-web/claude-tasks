@@ -91,3 +91,8 @@ Chưa dự án nào có repo riêng cho Đăng bài/Website/Nhóm theo nghĩa "d
 - Link `claude://` (HKCU\Software\Classes\claude) trỏ về app mới.
 - Kiểm tra phiên bản app: xem thư mục `app-*` ở trên, KHÔNG dùng `Get-AppxPackage` (22/12 báo nhầm "không cập nhật được" vì vậy).
 - Sao lưu app cũ: `C:\Users\Admin\dieu-phoi\sao-luu-app-claude-cu`.
+
+## Trực 24/7 (từ 23/12/2026)
+- Bộ trực `C:\Users\Admin\dieu-phoi\truc\giam-sat.js` (Task Scheduler "dieu-phoi truc 24-7", chạy ẩn, mỗi 10 phút tự bật nếu chưa chạy):
+  đo mỗi phút, bật lại chương trình đã chết, không tắt gì, ghi sự kiện để đánh thức phiên quản trị. Trang xem: cổng 8799 trên máy.
+- Phiên quản trị giao ban 08:30, 13:30, 21:00 theo `dieu-phoi\truc\QUY-TRINH.md`; các phiên báo việc bằng `bao-viec.js` cùng thư mục.
