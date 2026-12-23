@@ -73,9 +73,25 @@
     {
       "id": "dang-bai",
       "name": "Đăng bài & Chatbot",
-      "goal": "Bot rep đúng xưng hô, hỏi chủ trước khi rep",
+      "goal": "Tăng lượt xem mỗi ngày và khách mới hỏi máy",
       "due": "",
       "tasks": [
+        {
+          "title": "Long duyệt: 5 tin Marketplace đã soạn sẵn",
+          "status": "todo"
+        },
+        {
+          "title": "Long chốt: xin vào tiếp 18 nhóm mới",
+          "status": "todo"
+        },
+        {
+          "title": "Long chốt: nhắc duyệt bài thêm, đỡ lỡ phiên",
+          "status": "todo"
+        },
+        {
+          "title": "Đăng bài lên Marketplace",
+          "status": "todo"
+        },
         {
           "title": "Long làm: claude setup-token trước 22/12",
           "status": "todo"
@@ -89,8 +105,9 @@
           "status": "todo"
         },
         {
-          "title": "Đăng bài lên Marketplace",
-          "status": "todo"
+          "title": "Đo lượt xem và khách mới 7 ngày qua",
+          "status": "done",
+          "doneAt": "2026-12-23"
         },
         {
           "title": "Kiểm tra đăng Page sau bản sửa nút Tiếp",
@@ -98,8 +115,9 @@
           "doneAt": "2026-12-23"
         },
         {
-          "title": "Thay 2 nhóm kẹt duyệt bằng nhóm xem cao",
-          "status": "todo"
+          "title": "2 nhóm kẹt duyệt: vẫn lên bài bằng nick huyện",
+          "status": "done",
+          "doneAt": "2026-12-23"
         },
         {
           "title": "Lệnh đăng/đổi chờ bot rep xong, không từ chối",
