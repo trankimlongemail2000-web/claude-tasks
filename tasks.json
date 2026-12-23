@@ -236,7 +236,7 @@
       "due": "2027-02-06",
       "tasks": [
         {
-          "title": "Long duyệt: 7 bài và số người mời mỗi ngày",
+          "title": "Long duyệt: bài mẫu giọng mới",
           "status": "todo"
         },
         {
@@ -260,9 +260,8 @@
           "status": "todo"
         },
         {
-          "title": "Soạn 7 bài hữu ích có ảnh",
-          "status": "done",
-          "doneAt": "2026-12-23"
+          "title": "Viết lại bài nhóm theo giọng mới",
+          "status": "doing"
         },
         {
           "title": "Đo số nền của nhóm",
