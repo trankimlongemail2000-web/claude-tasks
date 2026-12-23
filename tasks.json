@@ -77,20 +77,8 @@
       "due": "",
       "tasks": [
         {
-          "title": "Long duyệt: 5 tin Marketplace đã soạn sẵn",
-          "status": "todo"
-        },
-        {
-          "title": "Long chốt: xin vào tiếp 18 nhóm mới",
-          "status": "todo"
-        },
-        {
-          "title": "Long chốt: nhắc duyệt bài thêm, đỡ lỡ phiên",
-          "status": "todo"
-        },
-        {
-          "title": "Đăng bài lên Marketplace",
-          "status": "todo"
+          "title": "Xin vào nhóm mới, đợt 2: 24/12",
+          "status": "doing"
         },
         {
           "title": "Long làm: claude setup-token trước 22/12",
@@ -103,6 +91,16 @@
         {
           "title": "Kiểm tra bot rep: xưng hô + hỏi chủ qua Telegram",
           "status": "todo"
+        },
+        {
+          "title": "Nhắc duyệt bài thêm sau 1 và 2 tiếng",
+          "status": "done",
+          "doneAt": "2026-12-23"
+        },
+        {
+          "title": "Đăng 5 tin Marketplace",
+          "status": "done",
+          "doneAt": "2026-12-23"
         },
         {
           "title": "Đo lượt xem và khách mới 7 ngày qua",
@@ -131,16 +129,6 @@
         },
         {
           "title": "Trực lỗi tự động: gãy là Claude tự sửa",
-          "status": "done",
-          "doneAt": "2026-12-18"
-        },
-        {
-          "title": "Đo lại lượt xem nhóm (16 ngày, 16.097 xem)",
-          "status": "done",
-          "doneAt": "2026-12-18"
-        },
-        {
-          "title": "Sửa tên 4 thư mục máy, bỏ máy Dell sai tên",
           "status": "done",
           "doneAt": "2026-12-18"
         }
