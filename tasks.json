@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-23",
+  "updated": "2026-12-23T10:19:12.127Z",
   "projects": [
     {
       "id": "trang-bot",
@@ -137,6 +137,14 @@
       "due": "",
       "tasks": [
         {
+          "title": "Long chốt: nút Nhắn Messenger ở trang chủ",
+          "status": "todo"
+        },
+        {
+          "title": "Đo lại từ khoá sửa laptop, sửa máy tính (28/12)",
+          "status": "todo"
+        },
+        {
           "title": "Đo khách bấm đặt máy (GA) + bài AI ~31/12",
           "status": "todo"
         },
@@ -149,16 +157,31 @@
           "status": "todo"
         },
         {
-          "title": "Sửa lap-chi-muc thoát lỗi 0xC0000409",
-          "status": "todo"
-        },
-        {
           "title": "Long chốt: bật 2 bước Google lấy số SC",
           "status": "todo"
         },
         {
           "title": "Long chốt: tạo TikTok rồi viết kịch bản",
           "status": "todo"
+        },
+        {
+          "title": "Sửa tên máy còn sót số giá (MacBook Air M3)",
+          "status": "todo"
+        },
+        {
+          "title": "Sửa lap-chi-muc thoát lỗi 0xC0000409",
+          "status": "done",
+          "doneAt": "2026-12-23"
+        },
+        {
+          "title": "Nút Messenger trỏ về Page, đếm khách từ web",
+          "status": "done",
+          "doneAt": "2026-12-23"
+        },
+        {
+          "title": "Đồng bộ kho hết treo, web khớp máy đã bán",
+          "status": "done",
+          "doneAt": "2026-12-23"
         },
         {
           "title": "Sửa kiem-web.js: chỉ xét nhóm User-agent * và Googlebot",
@@ -182,21 +205,6 @@
         },
         {
           "title": "llms.txt cho trợ lý AI (sinh mỗi lần build)",
-          "status": "done",
-          "doneAt": "2026-12-17"
-        },
-        {
-          "title": "3 bài hỏi–đáp cho trợ lý AI",
-          "status": "done",
-          "doneAt": "2026-12-17"
-        },
-        {
-          "title": "Trang lọc máy gọn: nhu cầu + giá",
-          "status": "done",
-          "doneAt": "2026-12-17"
-        },
-        {
-          "title": "GA đếm sự kiện mở hộp đặt máy",
           "status": "done",
           "doneAt": "2026-12-17"
         }
