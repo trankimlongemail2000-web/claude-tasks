@@ -8,10 +8,6 @@
       "due": "",
       "tasks": [
         {
-          "title": "Long chốt: bật bản bot xử lý đơn đặt từ web",
-          "status": "todo"
-        },
-        {
           "title": "Long chốt: thử nhắn Page bằng nick ngoài",
           "status": "todo"
         },
@@ -30,6 +26,11 @@
         {
           "title": "Theo dõi hội thoại thật, sửa chỗ trả lời kém",
           "status": "doing"
+        },
+        {
+          "title": "Đơn đặt từ web báo Long ngay, che log",
+          "status": "done",
+          "doneAt": "2026-12-23"
         },
         {
           "title": "Link m.me riêng cho web, bài, nhóm, quầy",
@@ -65,11 +66,6 @@
           "title": "Dựng named tunnel Cloudflare cho bot",
           "status": "done",
           "doneAt": "2026-12-18"
-        },
-        {
-          "title": "Kênh lệnh từ xa qua GitHub (dieu-khien.js)",
-          "status": "done",
-          "doneAt": "2026-12-12"
         }
       ],
       "chat": "https://claude.ai/code/session_01JvsivELTTTmGN694Yx4J7D"
