@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-21T07:13:28Z",
+  "updated": "2026-12-23",
   "projects": [
     {
       "id": "trang-bot",
@@ -8,11 +8,19 @@
       "due": "",
       "tasks": [
         {
-          "title": "Bot tự chạy lại khi chết (chay.cmd không lặp)",
+          "title": "Long chốt: khởi động lại bot để chạy bản mới",
           "status": "todo"
         },
         {
-          "title": "Bot/kênh lệnh lỗi tự báo sổ lỗi (bao-loi.js)",
+          "title": "Lỗi ảnh hưởng khách tự báo sổ lỗi (chờ bật lại)",
+          "status": "doing"
+        },
+        {
+          "title": "Long chốt: khách chờ chủ, bot vẫn trả lời câu khác",
+          "status": "todo"
+        },
+        {
+          "title": "Long chốt: bật message_echoes để bot biết chủ rep",
           "status": "todo"
         },
         {
@@ -21,7 +29,13 @@
         },
         {
           "title": "Đếm tuần: khách hỏi → hẹn ghé/chuyển chủ",
-          "status": "todo"
+          "status": "done",
+          "doneAt": "2026-12-23"
+        },
+        {
+          "title": "Bot tự chạy lại khi chết (bộ trực giam-sat)",
+          "status": "done",
+          "doneAt": "2026-12-23"
         },
         {
           "title": "Thêm laptopkontum.com vào Cloudflare",
@@ -52,16 +66,6 @@
           "title": "Telegram hai chiều: chủ hướng dẫn, bot nhắn khách",
           "status": "done",
           "doneAt": "2026-12-12"
-        },
-        {
-          "title": "Tự chuyển sang OpenRouter khi hết hạn mức",
-          "status": "done",
-          "doneAt": "2026-12-12"
-        },
-        {
-          "title": "Nối webhook Meta vào bot",
-          "status": "done",
-          "doneAt": "2026-12-11"
         }
       ],
       "chat": "https://claude.ai/code/session_01JvsivELTTTmGN694Yx4J7D"
