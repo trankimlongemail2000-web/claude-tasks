@@ -8,24 +8,39 @@
       "due": "",
       "tasks": [
         {
-          "title": "Long chốt: khởi động lại bot để chạy bản mới",
+          "title": "Long chốt: thử nhắn Page bằng nick ngoài",
           "status": "todo"
         },
         {
-          "title": "Lỗi ảnh hưởng khách tự báo sổ lỗi (chờ bật lại)",
+          "title": "Đo người mới nhắn Page mỗi tuần theo nguồn",
           "status": "doing"
         },
         {
-          "title": "Long chốt: khách chờ chủ, bot vẫn trả lời câu khác",
+          "title": "Long chốt: in mã QR nhắn Page ở quầy",
           "status": "todo"
         },
         {
-          "title": "Long chốt: bật message_echoes để bot biết chủ rep",
+          "title": "Long chốt: bật thêm trường webhook Meta",
           "status": "todo"
         },
         {
           "title": "Theo dõi hội thoại thật, sửa chỗ trả lời kém",
           "status": "doing"
+        },
+        {
+          "title": "Link m.me riêng cho web, bài, nhóm, quầy",
+          "status": "done",
+          "doneAt": "2026-12-23"
+        },
+        {
+          "title": "Khách chờ chủ, bot vẫn trả lời câu khác",
+          "status": "done",
+          "doneAt": "2026-12-23"
+        },
+        {
+          "title": "Lỗi ảnh hưởng khách tự báo sổ lỗi",
+          "status": "done",
+          "doneAt": "2026-12-23"
         },
         {
           "title": "Đếm tuần: khách hỏi → hẹn ghé/chuyển chủ",
@@ -49,21 +64,6 @@
         },
         {
           "title": "Kênh lệnh từ xa qua GitHub (dieu-khien.js)",
-          "status": "done",
-          "doneAt": "2026-12-12"
-        },
-        {
-          "title": "Log theo ngày, tự đẩy lên nhánh log",
-          "status": "done",
-          "doneAt": "2026-12-12"
-        },
-        {
-          "title": "Biết máy còn/đã bán (/daban, /conhang)",
-          "status": "done",
-          "doneAt": "2026-12-12"
-        },
-        {
-          "title": "Telegram hai chiều: chủ hướng dẫn, bot nhắn khách",
           "status": "done",
           "doneAt": "2026-12-12"
         }
