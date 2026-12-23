@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-23",
+  "updated": "2026-12-23T14:06:03.693Z",
   "projects": [
     {
       "id": "trang-bot",
@@ -143,6 +143,10 @@
       "due": "",
       "tasks": [
         {
+          "title": "Long chốt: có biển hiệu riêng để lập hồ sơ Maps?",
+          "status": "todo"
+        },
+        {
           "title": "Long chốt: nút Nhắn Messenger ở trang chủ",
           "status": "todo"
         },
@@ -172,7 +176,8 @@
         },
         {
           "title": "Sửa tên máy còn sót số giá (MacBook Air M3)",
-          "status": "todo"
+          "status": "done",
+          "doneAt": "2026-12-23"
         },
         {
           "title": "Sửa lap-chi-muc thoát lỗi 0xC0000409",
@@ -190,6 +195,11 @@
           "doneAt": "2026-12-23"
         },
         {
+          "title": "Soạn nháp hồ sơ Google Maps",
+          "status": "done",
+          "doneAt": "2026-12-23"
+        },
+        {
           "title": "Sửa kiem-web.js: chỉ xét nhóm User-agent * và Googlebot",
           "status": "done",
           "doneAt": "2026-12-18"
@@ -203,16 +213,6 @@
           "title": "do-hang.js đã đo đủ 10 từ khoá (có sẵn)",
           "status": "done",
           "doneAt": "2026-12-18"
-        },
-        {
-          "title": "Cloudflare mở cho bot AI, robots.txt sạch",
-          "status": "done",
-          "doneAt": "2026-12-17"
-        },
-        {
-          "title": "llms.txt cho trợ lý AI (sinh mỗi lần build)",
-          "status": "done",
-          "doneAt": "2026-12-17"
         }
       ],
       "chat": "https://claude.ai/code/session_01JvsivGPvP4XVjBqZzX5e4u"
