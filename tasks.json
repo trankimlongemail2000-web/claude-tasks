@@ -90,7 +90,8 @@
         },
         {
           "title": "Kiểm tra đăng Page sau bản sửa nút Tiếp",
-          "status": "todo"
+          "status": "done",
+          "doneAt": "2026-12-23"
         },
         {
           "title": "Thay 2 nhóm kẹt duyệt bằng nhóm xem cao",
@@ -123,7 +124,7 @@
         }
       ],
       "chat": "https://claude.ai/code/session_01JvsivDRjBkKBu6qYwSBBUp",
-      "updated": "2026-12-20"
+      "updated": "2026-12-23"
     },
     {
       "id": "website",
