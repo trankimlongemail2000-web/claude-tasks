@@ -210,12 +210,16 @@
       "due": "2027-02-06",
       "tasks": [
         {
-          "title": "Đăng bài hữu ích mỗi ngày lên nhóm",
+          "title": "Long duyệt: 7 bài và số người mời mỗi ngày",
           "status": "todo"
         },
         {
+          "title": "Đăng bài hữu ích mỗi ngày lên nhóm",
+          "status": "doing"
+        },
+        {
           "title": "Mời bạn đã nhận lời vào nhóm",
-          "status": "todo"
+          "status": "doing"
         },
         {
           "title": "Chia sẻ bài nhóm ra nhóm rao vặt Kon Tum",
@@ -228,6 +232,16 @@
         {
           "title": "Trả lời bài thành viên (duyệt Telegram)",
           "status": "todo"
+        },
+        {
+          "title": "Soạn 7 bài hữu ích có ảnh",
+          "status": "done",
+          "doneAt": "2026-12-23"
+        },
+        {
+          "title": "Đo số nền của nhóm",
+          "status": "done",
+          "doneAt": "2026-12-23"
         },
         {
           "title": "Gắn báo lỗi chung vào lịch chạy nền",
