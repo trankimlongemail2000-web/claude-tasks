@@ -16,7 +16,7 @@
           "status": "doing"
         },
         {
-          "title": "Long chốt: in mã QR nhắn Page ở quầy",
+          "title": "Long chốt: duyệt và in tờ QR ở quầy",
           "status": "todo"
         },
         {
@@ -26,6 +26,11 @@
         {
           "title": "Theo dõi hội thoại thật, sửa chỗ trả lời kém",
           "status": "doing"
+        },
+        {
+          "title": "Làm tờ QR A4 để quầy, đã giải mã đúng",
+          "status": "done",
+          "doneAt": "2026-12-23"
         },
         {
           "title": "Đơn đặt từ web báo Long ngay, che log",
@@ -59,11 +64,6 @@
         },
         {
           "title": "Thêm laptopkontum.com vào Cloudflare",
-          "status": "done",
-          "doneAt": "2026-12-18"
-        },
-        {
-          "title": "Dựng named tunnel Cloudflare cho bot",
           "status": "done",
           "doneAt": "2026-12-18"
         }
