@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-23T10:19:12.127Z",
+  "updated": "2026-12-23",
   "projects": [
     {
       "id": "trang-bot",
@@ -7,6 +7,10 @@
       "goal": "Nâng cấp cách bot trả lời khách theo phản hồi thực tế",
       "due": "",
       "tasks": [
+        {
+          "title": "Long chốt: bật bản bot xử lý đơn đặt từ web",
+          "status": "todo"
+        },
         {
           "title": "Long chốt: thử nhắn Page bằng nick ngoài",
           "status": "todo"
