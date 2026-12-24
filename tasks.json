@@ -77,12 +77,12 @@
       "due": "",
       "tasks": [
         {
-          "title": "Xin vào nhóm mới, đợt 2: 24/12",
+          "title": "Bot tự đăng bài sau 1 tiếng chưa duyệt",
           "status": "doing"
         },
         {
-          "title": "Long làm: claude setup-token trước 22/12",
-          "status": "todo"
+          "title": "Xin vào nhóm mới, đợt 2: 24/12",
+          "status": "doing"
         },
         {
           "title": "Long chốt: bot tự rep lại khách sau khi hết hạn mức",
@@ -91,6 +91,11 @@
         {
           "title": "Kiểm tra bot rep: xưng hô + hỏi chủ qua Telegram",
           "status": "todo"
+        },
+        {
+          "title": "Long làm: claude setup-token trước 22/12",
+          "status": "done",
+          "doneAt": "2026-12-24"
         },
         {
           "title": "Nhắc duyệt bài thêm sau 1 và 2 tiếng",
@@ -126,15 +131,10 @@
           "title": "Sửa trùng cổng 8787, kho-server ghi lại log",
           "status": "done",
           "doneAt": "2026-12-19"
-        },
-        {
-          "title": "Trực lỗi tự động: gãy là Claude tự sửa",
-          "status": "done",
-          "doneAt": "2026-12-18"
         }
       ],
       "chat": "https://claude.ai/code/session_01JvsivDRjBkKBu6qYwSBBUp",
-      "updated": "2026-12-23"
+      "updated": "2026-12-24"
     },
     {
       "id": "website",
