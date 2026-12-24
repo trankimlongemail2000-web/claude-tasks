@@ -115,14 +115,26 @@
           "doneAt": "2026-12-23"
         },
         {
-          "title": "Kiểm tra đăng Page sau bản sửa nút Tiếp",
+          "title": "Nhường suất nhóm yếu cho nhóm mới",
           "status": "done",
-          "doneAt": "2026-12-23"
+          "doneAt": "2026-12-24"
         },
         {
-          "title": "2 nhóm kẹt duyệt: vẫn lên bài bằng nick huyện",
+          "title": "Báo Telegram khi có khách Marketplace",
           "status": "done",
-          "doneAt": "2026-12-23"
+          "doneAt": "2026-12-24"
+        },
+        {
+          "title": "Long duyệt: 5 tin Marketplace đợt 2",
+          "status": "todo"
+        },
+        {
+          "title": "Long chốt: tránh máy cùng dòng, trùng nhóm huyện",
+          "status": "todo"
+        },
+        {
+          "title": "Long chấm: 5 câu mở bài mới",
+          "status": "todo"
         }
       ],
       "chat": "https://claude.ai/code/session_01JvsivDRjBkKBu6qYwSBBUp",
