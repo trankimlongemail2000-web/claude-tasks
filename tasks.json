@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-24T01:11:49.770Z",
+  "updated": "2026-12-24T01:39:19.705Z",
   "projects": [
     {
       "id": "trang-bot",
@@ -143,6 +143,10 @@
       "due": "",
       "tasks": [
         {
+          "title": "Long chốt: đăng trang mua laptop từ Gia Lai",
+          "status": "todo"
+        },
+        {
           "title": "Long chốt: nút Nhắn Messenger ở trang chủ",
           "status": "todo"
         },
@@ -169,6 +173,11 @@
         {
           "title": "Long chốt: tạo TikTok rồi viết kịch bản",
           "status": "todo"
+        },
+        {
+          "title": "Phân tích câu tìm 3 tháng, nháp trang Gia Lai",
+          "status": "done",
+          "doneAt": "2026-12-24"
         },
         {
           "title": "Sửa tên máy còn sót số giá (MacBook Air M3)",
@@ -202,11 +211,6 @@
         },
         {
           "title": "kiem-web ghi nội dung robots.txt vào chi tiết lỗi",
-          "status": "done",
-          "doneAt": "2026-12-18"
-        },
-        {
-          "title": "do-hang.js đã đo đủ 10 từ khoá (có sẵn)",
           "status": "done",
           "doneAt": "2026-12-18"
         }
