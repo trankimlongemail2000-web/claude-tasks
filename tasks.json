@@ -78,7 +78,8 @@
       "tasks": [
         {
           "title": "Bot tự đăng bài sau 1 tiếng chưa duyệt",
-          "status": "doing"
+          "status": "done",
+          "doneAt": "2026-12-24"
         },
         {
           "title": "Xin vào nhóm mới, đợt 2: 24/12",
@@ -122,11 +123,6 @@
           "title": "2 nhóm kẹt duyệt: vẫn lên bài bằng nick huyện",
           "status": "done",
           "doneAt": "2026-12-23"
-        },
-        {
-          "title": "Lệnh đăng/đổi chờ bot rep xong, không từ chối",
-          "status": "done",
-          "doneAt": "2026-12-20"
         }
       ],
       "chat": "https://claude.ai/code/session_01JvsivDRjBkKBu6qYwSBBUp",
