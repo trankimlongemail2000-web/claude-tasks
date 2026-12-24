@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-24T01:44:54.247Z",
+  "updated": "2026-12-24T06:32:03.338Z",
   "projects": [
     {
       "id": "trang-bot",
@@ -16,7 +16,7 @@
           "status": "doing"
         },
         {
-          "title": "Long chốt: duyệt và in tờ QR ở quầy",
+          "title": "Tạm gác: in tờ QR ở quầy",
           "status": "todo"
         },
         {
@@ -240,7 +240,7 @@
           "status": "todo"
         },
         {
-          "title": "Long chốt: mã QR vào nhóm ở quầy tiệm",
+          "title": "Tạm gác: mã QR vào nhóm ở quầy tiệm",
           "status": "todo"
         },
         {
