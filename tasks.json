@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-23T14:06:03.693Z",
+  "updated": "2026-12-24T01:11:49.770Z",
   "projects": [
     {
       "id": "trang-bot",
@@ -142,10 +142,6 @@
       "goal": "",
       "due": "",
       "tasks": [
-        {
-          "title": "Long chốt: có biển hiệu riêng để lập hồ sơ Maps?",
-          "status": "todo"
-        },
         {
           "title": "Long chốt: nút Nhắn Messenger ở trang chủ",
           "status": "todo"
