@@ -82,7 +82,8 @@
         },
         {
           "title": "Xin vào nhóm mới, đợt 2: 24/12",
-          "status": "doing"
+          "status": "done",
+          "doneAt": "2026-12-24"
         },
         {
           "title": "Long chốt: bot tự rep lại khách sau khi hết hạn mức",
@@ -126,11 +127,6 @@
           "title": "Lệnh đăng/đổi chờ bot rep xong, không từ chối",
           "status": "done",
           "doneAt": "2026-12-20"
-        },
-        {
-          "title": "Sửa trùng cổng 8787, kho-server ghi lại log",
-          "status": "done",
-          "doneAt": "2026-12-19"
         }
       ],
       "chat": "https://claude.ai/code/session_01JvsivDRjBkKBu6qYwSBBUp",
