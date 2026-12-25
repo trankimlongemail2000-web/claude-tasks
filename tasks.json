@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-24T06:34:35.279Z",
+  "updated": "2026-12-25T06:43:26.320Z",
   "projects": [
     {
       "id": "trang-bot",
@@ -139,7 +139,11 @@
       "due": "",
       "tasks": [
         {
-          "title": "Long chốt: 3 mục nháp tăng lượt bấm Google",
+          "title": "Đổi mô tả trang sửa laptop, sau khi đo hạng 28/12",
+          "status": "todo"
+        },
+        {
+          "title": "Đo lại trang danh mục, sinh viên (22/01)",
           "status": "todo"
         },
         {
@@ -175,6 +179,11 @@
           "status": "todo"
         },
         {
+          "title": "Sửa mô tả 5 trang danh mục, thêm chọn máy theo ngành",
+          "status": "done",
+          "doneAt": "2026-12-25"
+        },
+        {
           "title": "Soạn nháp tăng lượt bấm Google, trang sinh viên",
           "status": "done",
           "doneAt": "2026-12-24"
@@ -206,11 +215,6 @@
         },
         {
           "title": "Đồng bộ kho hết treo, web khớp máy đã bán",
-          "status": "done",
-          "doneAt": "2026-12-23"
-        },
-        {
-          "title": "Soạn nháp hồ sơ Google Maps",
           "status": "done",
           "doneAt": "2026-12-23"
         }
