@@ -105,16 +105,6 @@
           "doneAt": "2026-12-23"
         },
         {
-          "title": "Đăng 5 tin Marketplace",
-          "status": "done",
-          "doneAt": "2026-12-23"
-        },
-        {
-          "title": "Đo lượt xem và khách mới 7 ngày qua",
-          "status": "done",
-          "doneAt": "2026-12-23"
-        },
-        {
           "title": "Nhường suất nhóm yếu cho nhóm mới",
           "status": "done",
           "doneAt": "2026-12-24"
@@ -125,12 +115,14 @@
           "doneAt": "2026-12-24"
         },
         {
-          "title": "Long duyệt: 5 tin Marketplace đợt 2",
-          "status": "todo"
+          "title": "Đăng 5 tin Marketplace đợt 2",
+          "status": "done",
+          "doneAt": "2026-12-25"
         },
         {
-          "title": "Long chốt: tránh máy cùng dòng, trùng nhóm huyện",
-          "status": "todo"
+          "title": "Tránh máy cùng dòng, trùng nhóm huyện",
+          "status": "done",
+          "doneAt": "2026-12-25"
         },
         {
           "title": "Long chấm: 5 câu mở bài mới",
@@ -138,7 +130,7 @@
         }
       ],
       "chat": "https://claude.ai/code/session_01JvsivDRjBkKBu6qYwSBBUp",
-      "updated": "2026-12-24"
+      "updated": "2026-12-25"
     },
     {
       "id": "website",
