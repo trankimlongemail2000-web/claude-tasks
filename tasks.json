@@ -95,16 +95,6 @@
           "status": "todo"
         },
         {
-          "title": "Long làm: claude setup-token trước 22/12",
-          "status": "done",
-          "doneAt": "2026-12-24"
-        },
-        {
-          "title": "Nhắc duyệt bài thêm sau 1 và 2 tiếng",
-          "status": "done",
-          "doneAt": "2026-12-23"
-        },
-        {
           "title": "Nhường suất nhóm yếu cho nhóm mới",
           "status": "done",
           "doneAt": "2026-12-24"
@@ -125,8 +115,14 @@
           "doneAt": "2026-12-25"
         },
         {
-          "title": "Long chấm: 5 câu mở bài mới",
-          "status": "todo"
+          "title": "Dùng 5 câu mở bài Long đã duyệt",
+          "status": "done",
+          "doneAt": "2026-12-25"
+        },
+        {
+          "title": "Đổi nhóm gốc lượt 3 sang nhóm đông xem",
+          "status": "done",
+          "doneAt": "2026-12-25"
         }
       ],
       "chat": "https://claude.ai/code/session_01JvsivDRjBkKBu6qYwSBBUp",
