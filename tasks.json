@@ -8,7 +8,7 @@
       "due": "",
       "tasks": [
         {
-          "title": "Khách cần máy kho chưa có: hỏi rõ, báo Long tìm",
+          "title": "Kho không có máy khách cần: ghi lại, báo Long",
           "status": "doing"
         },
         {
@@ -81,7 +81,7 @@
       "due": "",
       "tasks": [
         {
-          "title": "Khách cần máy kho chưa có: hỏi rõ, báo Long tìm",
+          "title": "Kho không có máy khách cần: ghi lại, báo Long",
           "status": "doing"
         },
         {
