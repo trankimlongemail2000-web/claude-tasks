@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-26T08:17:11.083Z",
+  "updated": "2026-12-26T09:37:15.735Z",
   "projects": [
     {
       "id": "trang-bot",
@@ -28,6 +28,16 @@
           "status": "doing"
         },
         {
+          "title": "Bot biết cỡ màn, độ phân giải, cân nặng máy",
+          "status": "done",
+          "doneAt": "2026-12-26"
+        },
+        {
+          "title": "Tin Telegram báo chủ ngắn gọn",
+          "status": "done",
+          "doneAt": "2026-12-26"
+        },
+        {
           "title": "Kho không có máy: ghi sổ, báo Long tìm hàng",
           "status": "done",
           "doneAt": "2026-12-26"
@@ -54,16 +64,6 @@
         },
         {
           "title": "Khách chờ chủ, bot vẫn trả lời câu khác",
-          "status": "done",
-          "doneAt": "2026-12-23"
-        },
-        {
-          "title": "Lỗi ảnh hưởng khách tự báo sổ lỗi",
-          "status": "done",
-          "doneAt": "2026-12-23"
-        },
-        {
-          "title": "Đếm tuần: khách hỏi → hẹn ghé/chuyển chủ",
           "status": "done",
           "doneAt": "2026-12-23"
         }
