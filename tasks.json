@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-25T06:43:26.320Z",
+  "updated": "2026-12-26T01:45:05.462Z",
   "projects": [
     {
       "id": "trang-bot",
@@ -135,6 +135,10 @@
       "due": "",
       "tasks": [
         {
+          "title": "Long chốt: đưa máy lên đầu trang chủ, sửa số máy",
+          "status": "todo"
+        },
+        {
           "title": "Đổi mô tả trang sửa laptop, sau khi đo hạng 28/12",
           "status": "todo"
         },
@@ -143,7 +147,7 @@
           "status": "todo"
         },
         {
-          "title": "Long chốt: nút Nhắn Messenger ở trang chủ",
+          "title": "Long chốt: nút Messenger ở trang chủ, lọc máy, danh mục",
           "status": "todo"
         },
         {
@@ -173,6 +177,11 @@
         {
           "title": "Đo lại trang Gia Lai trên Google (21/01)",
           "status": "todo"
+        },
+        {
+          "title": "Đọc số liệu web, đề xuất việc trước Tết",
+          "status": "done",
+          "doneAt": "2026-12-26"
         },
         {
           "title": "Sửa mô tả 5 trang danh mục, thêm chọn máy theo ngành",
@@ -206,11 +215,6 @@
         },
         {
           "title": "Nút Messenger trỏ về Page, đếm khách từ web",
-          "status": "done",
-          "doneAt": "2026-12-23"
-        },
-        {
-          "title": "Đồng bộ kho hết treo, web khớp máy đã bán",
           "status": "done",
           "doneAt": "2026-12-23"
         }
