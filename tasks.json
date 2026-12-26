@@ -28,6 +28,11 @@
           "status": "doing"
         },
         {
+          "title": "Khách im 15 phút, bot hỏi lại một câu",
+          "status": "done",
+          "doneAt": "2026-12-26"
+        },
+        {
           "title": "Bot biết cỡ màn, độ phân giải, cân nặng máy",
           "status": "done",
           "doneAt": "2026-12-26"
@@ -59,11 +64,6 @@
         },
         {
           "title": "Link m.me riêng cho web, bài, nhóm, quầy",
-          "status": "done",
-          "doneAt": "2026-12-23"
-        },
-        {
-          "title": "Khách chờ chủ, bot vẫn trả lời câu khác",
           "status": "done",
           "doneAt": "2026-12-23"
         }
