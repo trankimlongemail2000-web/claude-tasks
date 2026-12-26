@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-26T03:18:54.568Z",
+  "updated": "2026-12-26T06:37:34.129Z",
   "projects": [
     {
       "id": "trang-bot",
@@ -139,8 +139,8 @@
       "due": "",
       "tasks": [
         {
-          "title": "Soạn ô khách để lại nhu cầu khi chưa thấy máy hợp",
-          "status": "doing"
+          "title": "Long chốt: đưa ô để lại nhu cầu lên web",
+          "status": "todo"
         },
         {
           "title": "Đo nút Messenger, trang chủ: xem 11/01, chốt 24/01",
@@ -183,6 +183,11 @@
           "status": "todo"
         },
         {
+          "title": "Soạn ô khách để lại nhu cầu khi chưa thấy máy hợp",
+          "status": "done",
+          "doneAt": "2026-12-26"
+        },
+        {
           "title": "Đơn đặt máy trên web báo thẳng cho Long",
           "status": "done",
           "doneAt": "2026-12-26"
@@ -214,11 +219,6 @@
         },
         {
           "title": "Đăng trang mua laptop từ Gia Lai",
-          "status": "done",
-          "doneAt": "2026-12-24"
-        },
-        {
-          "title": "Phân tích câu tìm 3 tháng, nháp trang Gia Lai",
           "status": "done",
           "doneAt": "2026-12-24"
         }
