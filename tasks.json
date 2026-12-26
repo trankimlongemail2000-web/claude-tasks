@@ -139,6 +139,10 @@
       "due": "",
       "tasks": [
         {
+          "title": "Soạn ô khách để lại nhu cầu khi chưa thấy máy hợp",
+          "status": "doing"
+        },
+        {
           "title": "Đo nút Messenger, trang chủ: xem 11/01, chốt 24/01",
           "status": "todo"
         },
