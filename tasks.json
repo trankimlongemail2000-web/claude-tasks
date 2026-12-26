@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-26T02:44:44.988Z",
+  "updated": "2026-12-26",
   "projects": [
     {
       "id": "trang-bot",
@@ -7,10 +7,6 @@
       "goal": "Nâng cấp cách bot trả lời khách theo phản hồi thực tế",
       "due": "",
       "tasks": [
-        {
-          "title": "Kho không có máy khách cần: ghi lại, báo Long",
-          "status": "doing"
-        },
         {
           "title": "Long chốt: thử nhắn Page bằng nick ngoài",
           "status": "todo"
@@ -20,7 +16,7 @@
           "status": "doing"
         },
         {
-          "title": "Tạm gác: in tờ QR ở quầy",
+          "title": "Tạm gác: in tờ QR ở quầy (chờ Long nhắc)",
           "status": "todo"
         },
         {
@@ -30,6 +26,16 @@
         {
           "title": "Theo dõi hội thoại thật, sửa chỗ trả lời kém",
           "status": "doing"
+        },
+        {
+          "title": "Kho không có máy: ghi sổ, báo Long tìm hàng",
+          "status": "done",
+          "doneAt": "2026-12-26"
+        },
+        {
+          "title": "Bot biết đúng máy nào đã bán",
+          "status": "done",
+          "doneAt": "2026-12-26"
         },
         {
           "title": "Làm tờ QR A4 để quầy, đã giải mã đúng",
@@ -60,16 +66,6 @@
           "title": "Đếm tuần: khách hỏi → hẹn ghé/chuyển chủ",
           "status": "done",
           "doneAt": "2026-12-23"
-        },
-        {
-          "title": "Bot tự chạy lại khi chết (bộ trực giam-sat)",
-          "status": "done",
-          "doneAt": "2026-12-23"
-        },
-        {
-          "title": "Thêm laptopkontum.com vào Cloudflare",
-          "status": "done",
-          "doneAt": "2026-12-18"
         }
       ],
       "chat": "https://claude.ai/code/session_01JvsivELTTTmGN694Yx4J7D"
