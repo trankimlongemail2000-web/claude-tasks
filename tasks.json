@@ -8,6 +8,10 @@
       "due": "",
       "tasks": [
         {
+          "title": "Khách cần máy kho chưa có: hỏi rõ, báo Long tìm",
+          "status": "doing"
+        },
+        {
           "title": "Long chốt: thử nhắn Page bằng nick ngoài",
           "status": "todo"
         },
@@ -76,6 +80,10 @@
       "goal": "Tăng lượt xem mỗi ngày và khách mới hỏi máy",
       "due": "",
       "tasks": [
+        {
+          "title": "Khách cần máy kho chưa có: hỏi rõ, báo Long tìm",
+          "status": "doing"
+        },
         {
           "title": "Bot tự đăng bài sau 1 tiếng chưa duyệt",
           "status": "done",
