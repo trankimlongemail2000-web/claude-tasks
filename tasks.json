@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-26",
+  "updated": "2026-12-26T03:18:54.568Z",
   "projects": [
     {
       "id": "trang-bot",
@@ -139,14 +139,6 @@
       "due": "",
       "tasks": [
         {
-          "title": "Đơn đặt máy trên web báo thẳng cho Long",
-          "status": "doing"
-        },
-        {
-          "title": "Long chốt: nhập 2 biến Telegram vào Vercel",
-          "status": "todo"
-        },
-        {
           "title": "Đo nút Messenger, trang chủ: xem 11/01, chốt 24/01",
           "status": "todo"
         },
@@ -187,6 +179,11 @@
           "status": "todo"
         },
         {
+          "title": "Đơn đặt máy trên web báo thẳng cho Long",
+          "status": "done",
+          "doneAt": "2026-12-26"
+        },
+        {
           "title": "Web nhắc khách Đơn đã gửi chưa?",
           "status": "done",
           "doneAt": "2026-12-26"
@@ -220,11 +217,6 @@
           "title": "Phân tích câu tìm 3 tháng, nháp trang Gia Lai",
           "status": "done",
           "doneAt": "2026-12-24"
-        },
-        {
-          "title": "Sửa tên máy còn sót số giá (MacBook Air M3)",
-          "status": "done",
-          "doneAt": "2026-12-23"
         }
       ],
       "chat": "https://claude.ai/code/session_01JvsivGPvP4XVjBqZzX5e4u"
