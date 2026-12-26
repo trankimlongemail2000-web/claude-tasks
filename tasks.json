@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-26T01:45:05.462Z",
+  "updated": "2026-12-26T02:32:17.905Z",
   "projects": [
     {
       "id": "trang-bot",
@@ -135,7 +135,11 @@
       "due": "",
       "tasks": [
         {
-          "title": "Long chốt: đưa máy lên đầu trang chủ, sửa số máy",
+          "title": "Đo nút Messenger, trang chủ: xem 11/01, chốt 24/01",
+          "status": "todo"
+        },
+        {
+          "title": "Long chốt: cách giữ đơn web khi khách chưa bấm Gửi",
           "status": "todo"
         },
         {
@@ -144,10 +148,6 @@
         },
         {
           "title": "Đo lại trang danh mục, sinh viên (22/01)",
-          "status": "todo"
-        },
-        {
-          "title": "Long chốt: nút Messenger ở trang chủ, lọc máy, danh mục",
           "status": "todo"
         },
         {
@@ -177,6 +177,11 @@
         {
           "title": "Đo lại trang Gia Lai trên Google (21/01)",
           "status": "todo"
+        },
+        {
+          "title": "Nút Messenger 7 trang, đưa máy lên đầu trang chủ",
+          "status": "done",
+          "doneAt": "2026-12-26"
         },
         {
           "title": "Đọc số liệu web, đề xuất việc trước Tết",
@@ -210,11 +215,6 @@
         },
         {
           "title": "Sửa lap-chi-muc thoát lỗi 0xC0000409",
-          "status": "done",
-          "doneAt": "2026-12-23"
-        },
-        {
-          "title": "Nút Messenger trỏ về Page, đếm khách từ web",
           "status": "done",
           "doneAt": "2026-12-23"
         }
