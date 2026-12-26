@@ -183,8 +183,8 @@
           "status": "todo"
         },
         {
-          "title": "Long duyệt: ô \"Chưa thấy máy hợp?\" lên web",
-          "status": "todo",
+          "title": "Soạn ô khách để lại nhu cầu khi chưa thấy máy hợp",
+          "status": "done",
           "doneAt": "2026-12-26"
         },
         {
