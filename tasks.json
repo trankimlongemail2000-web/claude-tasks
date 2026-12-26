@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-26T02:32:17.905Z",
+  "updated": "2026-12-26T02:44:44.988Z",
   "projects": [
     {
       "id": "trang-bot",
@@ -147,6 +147,10 @@
           "status": "doing"
         },
         {
+          "title": "Long chốt: nhập 2 biến Telegram vào Vercel",
+          "status": "todo"
+        },
+        {
           "title": "Đo nút Messenger, trang chủ: xem 11/01, chốt 24/01",
           "status": "todo"
         },
@@ -187,6 +191,11 @@
           "status": "todo"
         },
         {
+          "title": "Web nhắc khách Đơn đã gửi chưa?",
+          "status": "done",
+          "doneAt": "2026-12-26"
+        },
+        {
           "title": "Nút Messenger 7 trang, đưa máy lên đầu trang chủ",
           "status": "done",
           "doneAt": "2026-12-26"
@@ -218,11 +227,6 @@
         },
         {
           "title": "Sửa tên máy còn sót số giá (MacBook Air M3)",
-          "status": "done",
-          "doneAt": "2026-12-23"
-        },
-        {
-          "title": "Sửa lap-chi-muc thoát lỗi 0xC0000409",
           "status": "done",
           "doneAt": "2026-12-23"
         }
