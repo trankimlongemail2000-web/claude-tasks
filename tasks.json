@@ -143,6 +143,10 @@
       "due": "",
       "tasks": [
         {
+          "title": "Đơn đặt máy trên web báo thẳng cho Long",
+          "status": "doing"
+        },
+        {
           "title": "Đo nút Messenger, trang chủ: xem 11/01, chốt 24/01",
           "status": "todo"
         },
