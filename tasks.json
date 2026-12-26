@@ -77,24 +77,26 @@
       "due": "",
       "tasks": [
         {
-          "title": "Tìm người đang cần mua laptop trong nhóm",
-          "status": "doing"
-        },
-        {
-          "title": "Soạn tin Marketplace cho các máy còn lại",
+          "title": "Long duyệt 14 tin Marketplace đợt 3",
           "status": "todo"
         },
         {
+          "title": "Tìm người đang cần mua laptop trong nhóm",
+          "status": "done",
+          "doneAt": "2026-12-26"
+        },
+        {
+          "title": "Soạn tin Marketplace cho các máy còn lại",
+          "status": "done",
+          "doneAt": "2026-12-26"
+        },
+        {
           "title": "Kho không có máy khách cần: ghi lại, báo Long",
-          "status": "doing"
+          "status": "done",
+          "doneAt": "2026-12-26"
         },
         {
           "title": "Bot tự đăng bài sau 1 tiếng chưa duyệt",
-          "status": "done",
-          "doneAt": "2026-12-24"
-        },
-        {
-          "title": "Xin vào nhóm mới, đợt 2: 24/12",
           "status": "done",
           "doneAt": "2026-12-24"
         },
@@ -105,16 +107,6 @@
         {
           "title": "Kiểm tra bot rep: xưng hô + hỏi chủ qua Telegram",
           "status": "todo"
-        },
-        {
-          "title": "Nhường suất nhóm yếu cho nhóm mới",
-          "status": "done",
-          "doneAt": "2026-12-24"
-        },
-        {
-          "title": "Báo Telegram khi có khách Marketplace",
-          "status": "done",
-          "doneAt": "2026-12-24"
         },
         {
           "title": "Đăng 5 tin Marketplace đợt 2",
@@ -138,7 +130,7 @@
         }
       ],
       "chat": "https://claude.ai/code/session_01JvsivDRjBkKBu6qYwSBBUp",
-      "updated": "2026-12-25"
+      "updated": "2026-12-26"
     },
     {
       "id": "website",
