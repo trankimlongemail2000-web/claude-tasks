@@ -77,6 +77,14 @@
       "due": "",
       "tasks": [
         {
+          "title": "Tìm người đang cần mua laptop trong nhóm",
+          "status": "doing"
+        },
+        {
+          "title": "Soạn tin Marketplace cho các máy còn lại",
+          "status": "todo"
+        },
+        {
           "title": "Kho không có máy khách cần: ghi lại, báo Long",
           "status": "doing"
         },
