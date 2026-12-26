@@ -55,12 +55,12 @@ function runTask(project, title) {
     `Làm task "${title}" của dự án ${project} (theo mục "Đồng bộ task lên widget" trong CLAUDE.md).`,
     `Task đã được đánh dấu doing. Làm xong thật sự thì đổi sang done (kèm doneAt) trong claude-tasks và push.`,
     `Nếu không làm được hoặc cần Long quyết định: giữ nguyên doing, không đoán.`,
-    `Cuối cùng trả lời 3-6 dòng: đã làm gì, kết quả, việc Long cần làm (nếu có).`,
+    `Cuối cùng trả lời tối đa 3 dòng ngắn như nhân viên báo sếp: kết quả, việc Long cần làm (nếu có). Không ghi tên file, mã lỗi, nhật ký.`,
   ].join("\n");
   running = { project, title, started: Date.now() };
   history.push(Date.now());
   log("chạy:", project, "|", title);
-  telegram(`▶️ Bắt đầu: ${title} (${project})`);
+  telegram(`▶️ Đang làm: ${title}`);
   const child = spawn("claude", ["-c", "-p", prompt, "--permission-mode", "acceptEdits",
     "--allowedTools", "Read,Edit,Write,Glob,Grep,Bash(git:*),Bash(node:*),Bash(npm:*)"],
     { cwd, shell: process.platform === "win32", windowsHide: true });
@@ -74,7 +74,7 @@ function runTask(project, title) {
     try { const t = (readTasks().projects.find(p => p.id === project)?.tasks || []).find(x => x.title === title); state = t?.status || "?"; } catch {}
     log("xong:", project, "|", title, "| exit", code, "| status", state);
     if (code !== 0) baoLoi("task chạy lỗi: " + title + " (" + project + ")", "exit " + code + ": " + out.trim().slice(-800));
-    telegram(`${state === "done" ? "✅ Xong" : "⚠️ Chưa xong"}: ${title} (${project})\n\n${out.trim().slice(-3000) || "(không có kết quả)"}`);
+    telegram(`${state === "done" ? "✅ Xong" : "⚠️ Chưa xong"}: ${title}\n${out.trim().slice(-600) || "Không có kết quả, cần xem lại."}`);
     running = null;
   });
 }
