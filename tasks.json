@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-26T09:37:15.735Z",
+  "updated": "2026-12-27T00:25:24.470Z",
   "projects": [
     {
       "id": "trang-bot",
@@ -26,6 +26,11 @@
         {
           "title": "Theo dõi hội thoại thật, sửa chỗ trả lời kém",
           "status": "doing"
+        },
+        {
+          "title": "Lời dặn bot gọn lại, đổi sang model Sonnet",
+          "status": "done",
+          "doneAt": "2026-12-27"
         },
         {
           "title": "Khách im 15 phút, bot hỏi lại một câu",
@@ -59,11 +64,6 @@
         },
         {
           "title": "Đơn đặt từ web báo Long ngay, che log",
-          "status": "done",
-          "doneAt": "2026-12-23"
-        },
-        {
-          "title": "Link m.me riêng cho web, bài, nhóm, quầy",
           "status": "done",
           "doneAt": "2026-12-23"
         }
