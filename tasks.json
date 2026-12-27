@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-27T00:29:03.549Z",
+  "updated": "2026-12-27T07:39:37.088Z",
   "projects": [
     {
       "id": "trang-bot",
@@ -138,6 +138,10 @@
       "goal": "",
       "due": "",
       "tasks": [
+        {
+          "title": "Long chốt: trang chủ mới + nút Lưu ảnh máy",
+          "status": "doing"
+        },
         {
           "title": "Đo nút Messenger, trang chủ: xem 11/01, chốt 24/01",
           "status": "todo"
