@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-27T00:25:24.470Z",
+  "updated": "2026-12-27T00:29:03.549Z",
   "projects": [
     {
       "id": "trang-bot",
@@ -179,6 +179,11 @@
           "status": "todo"
         },
         {
+          "title": "Tự sao lưu web mỗi đêm lên GitHub",
+          "status": "done",
+          "doneAt": "2026-12-27"
+        },
+        {
           "title": "Đưa ô để lại nhu cầu lên web",
           "status": "done",
           "doneAt": "2026-12-26"
@@ -212,11 +217,6 @@
           "title": "Sửa mô tả 5 trang danh mục, thêm chọn máy theo ngành",
           "status": "done",
           "doneAt": "2026-12-25"
-        },
-        {
-          "title": "Soạn nháp tăng lượt bấm Google, trang sinh viên",
-          "status": "done",
-          "doneAt": "2026-12-24"
         }
       ],
       "chat": "https://claude.ai/code/session_01JvsivGPvP4XVjBqZzX5e4u"
