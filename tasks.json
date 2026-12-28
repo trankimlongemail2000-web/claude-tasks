@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-28T01:33:52.616Z",
+  "updated": "2026-12-28T06:33:36.446Z",
   "projects": [
     {
       "id": "trang-bot",
@@ -155,15 +155,7 @@
           "status": "todo"
         },
         {
-          "title": "Đổi mô tả trang sửa laptop, sau khi đo hạng 28/12",
-          "status": "todo"
-        },
-        {
           "title": "Đo lại trang danh mục, sinh viên (22/01)",
-          "status": "todo"
-        },
-        {
-          "title": "Đo lại từ khoá sửa laptop, sửa máy tính (28/12)",
           "status": "todo"
         },
         {
@@ -189,6 +181,20 @@
         {
           "title": "Đo lại trang Gia Lai trên Google (21/01)",
           "status": "todo"
+        },
+        {
+          "title": "Đo lại trang sửa laptop sau khi đổi mô tả (11/01)",
+          "status": "todo"
+        },
+        {
+          "title": "Đổi mô tả trang sửa laptop, sau khi đo hạng 28/12",
+          "status": "done",
+          "doneAt": "2026-12-28"
+        },
+        {
+          "title": "Đo lại từ khoá sửa laptop, sửa máy tính (28/12)",
+          "status": "done",
+          "doneAt": "2026-12-28"
         },
         {
           "title": "Tự sao lưu web mỗi đêm lên GitHub",
@@ -219,16 +225,6 @@
           "title": "Nút Messenger 7 trang, đưa máy lên đầu trang chủ",
           "status": "done",
           "doneAt": "2026-12-26"
-        },
-        {
-          "title": "Đọc số liệu web, đề xuất việc trước Tết",
-          "status": "done",
-          "doneAt": "2026-12-26"
-        },
-        {
-          "title": "Sửa mô tả 5 trang danh mục, thêm chọn máy theo ngành",
-          "status": "done",
-          "doneAt": "2026-12-25"
         }
       ],
       "chat": "https://claude.ai/code/session_01JvsivGPvP4XVjBqZzX5e4u"
