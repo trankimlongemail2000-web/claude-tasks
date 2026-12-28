@@ -85,8 +85,9 @@
       "due": "",
       "tasks": [
         {
-          "title": "Đăng tin Marketplace đợt 3 (xong 9, còn 3: 28/12)",
-          "status": "doing"
+          "title": "Đăng tin Marketplace đợt 3",
+          "status": "done",
+          "doneAt": "2026-12-28"
         },
         {
           "title": "Tìm người đang cần mua laptop trong nhóm",
@@ -102,11 +103,6 @@
           "title": "Kho không có máy khách cần: ghi lại, báo Long",
           "status": "done",
           "doneAt": "2026-12-26"
-        },
-        {
-          "title": "Bot tự đăng bài sau 1 tiếng chưa duyệt",
-          "status": "done",
-          "doneAt": "2026-12-24"
         },
         {
           "title": "Long chốt: bot tự rep lại khách sau khi hết hạn mức",
@@ -138,7 +134,7 @@
         }
       ],
       "chat": "https://claude.ai/code/session_01JvsivDRjBkKBu6qYwSBBUp",
-      "updated": "2026-12-26"
+      "updated": "2026-12-28"
     },
     {
       "id": "website",
