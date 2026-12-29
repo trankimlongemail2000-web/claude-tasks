@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-29T01:32:16.000Z",
+  "updated": "2026-12-29T01:57:32.991Z",
   "projects": [
     {
       "id": "trang-bot",
@@ -10,10 +10,6 @@
         {
           "title": "Long chốt: thử nhắn Page bằng nick ngoài",
           "status": "todo"
-        },
-        {
-          "title": "Nút Gửi tin nhắn trên bài Page",
-          "status": "doing"
         },
         {
           "title": "Chờ Long đăng nhập: nhắn riêng người bình luận",
@@ -34,6 +30,11 @@
         {
           "title": "Theo dõi hội thoại thật, sửa chỗ trả lời kém",
           "status": "doing"
+        },
+        {
+          "title": "Nút Gửi tin nhắn trên bài Page",
+          "status": "done",
+          "doneAt": "2026-12-29"
         },
         {
           "title": "Lời dặn bot gọn lại, đổi sang model Sonnet",
@@ -67,11 +68,6 @@
         },
         {
           "title": "Làm tờ QR A4 để quầy, đã giải mã đúng",
-          "status": "done",
-          "doneAt": "2026-12-23"
-        },
-        {
-          "title": "Đơn đặt từ web báo Long ngay, che log",
           "status": "done",
           "doneAt": "2026-12-23"
         }
