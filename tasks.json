@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-28T06:33:36.446Z",
+  "updated": "2026-12-29T01:32:16.000Z",
   "projects": [
     {
       "id": "trang-bot",
@@ -12,11 +12,11 @@
           "status": "todo"
         },
         {
-          "title": "Long chốt: nút Gửi tin nhắn trên bài Page",
-          "status": "todo"
+          "title": "Nút Gửi tin nhắn trên bài Page",
+          "status": "doing"
         },
         {
-          "title": "Long chốt: trả lời bình luận bằng tin nhắn",
+          "title": "Chờ Long đăng nhập: nhắn riêng người bình luận",
           "status": "todo"
         },
         {
