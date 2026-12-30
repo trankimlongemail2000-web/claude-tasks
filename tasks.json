@@ -81,6 +81,16 @@
       "due": "",
       "tasks": [
         {
+          "title": "So lượt xem trước/sau khi thêm tên tiệm vào bài",
+          "status": "todo",
+          "due": "2027-01-06"
+        },
+        {
+          "title": "Thêm tên tiệm vào dòng địa chỉ bài đăng",
+          "status": "done",
+          "doneAt": "2026-12-30"
+        },
+        {
           "title": "Đăng tin Marketplace đợt 3",
           "status": "done",
           "doneAt": "2026-12-28"
@@ -122,15 +132,10 @@
           "title": "Dùng 5 câu mở bài Long đã duyệt",
           "status": "done",
           "doneAt": "2026-12-25"
-        },
-        {
-          "title": "Đổi nhóm gốc lượt 3 sang nhóm đông xem",
-          "status": "done",
-          "doneAt": "2026-12-25"
         }
       ],
       "chat": "https://claude.ai/code/session_01JvsivDRjBkKBu6qYwSBBUp",
-      "updated": "2026-12-28"
+      "updated": "2026-12-30"
     },
     {
       "id": "website",
