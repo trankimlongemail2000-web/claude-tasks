@@ -204,11 +204,6 @@
           "doneAt": "2026-12-26"
         },
         {
-          "title": "Soạn ô khách để lại nhu cầu khi chưa thấy máy hợp",
-          "status": "done",
-          "doneAt": "2026-12-26"
-        },
-        {
           "title": "Thêm dữ liệu máy đang bán cho ChatGPT, Gemini, Claude",
           "status": "done",
           "doneAt": "2026-12-30"
@@ -219,6 +214,11 @@
         },
         {
           "title": "Dựng hồ sơ Chợ Tốt, soạn sẵn tin (gác phần đăng)",
+          "status": "done",
+          "doneAt": "2026-12-30"
+        },
+        {
+          "title": "Thêm 5 bài hỏi đáp cho ChatGPT, Gemini, Claude",
           "status": "done",
           "doneAt": "2026-12-30"
         }
