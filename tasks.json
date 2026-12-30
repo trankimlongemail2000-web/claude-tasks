@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-29T01:57:32.991Z",
+  "updated": "2026-12-30T05:37:18.893Z",
   "projects": [
     {
       "id": "trang-bot",
@@ -139,10 +139,6 @@
       "due": "",
       "tasks": [
         {
-          "title": "Long chốt: trang chủ mới + nút Lưu ảnh máy",
-          "status": "doing"
-        },
-        {
           "title": "Đo nút Messenger, trang chủ: xem 11/01, chốt 24/01",
           "status": "todo"
         },
@@ -179,6 +175,15 @@
           "status": "todo"
         },
         {
+          "title": "Đo hạng Google sau giao diện mới (04/01, 11/01)",
+          "status": "todo"
+        },
+        {
+          "title": "Đưa giao diện mới + nút Lưu ảnh máy lên web",
+          "status": "done",
+          "doneAt": "2026-12-30"
+        },
+        {
           "title": "Đổi mô tả trang sửa laptop, sau khi đo hạng 28/12",
           "status": "done",
           "doneAt": "2026-12-28"
@@ -210,11 +215,6 @@
         },
         {
           "title": "Web nhắc khách Đơn đã gửi chưa?",
-          "status": "done",
-          "doneAt": "2026-12-26"
-        },
-        {
-          "title": "Nút Messenger 7 trang, đưa máy lên đầu trang chủ",
           "status": "done",
           "doneAt": "2026-12-26"
         }
