@@ -209,11 +209,6 @@
           "doneAt": "2026-12-26"
         },
         {
-          "title": "Đơn đặt máy trên web báo thẳng cho Long",
-          "status": "done",
-          "doneAt": "2026-12-26"
-        },
-        {
           "title": "Thêm dữ liệu máy đang bán cho ChatGPT, Gemini, Claude",
           "status": "done",
           "doneAt": "2026-12-30"
@@ -223,8 +218,9 @@
           "status": "todo"
         },
         {
-          "title": "Đăng máy sẵn hàng lên Chợ Tốt (đã soạn 20 tin, chờ đăng nhập)",
-          "status": "doing"
+          "title": "Dựng hồ sơ Chợ Tốt, soạn sẵn tin (gác phần đăng)",
+          "status": "done",
+          "doneAt": "2026-12-30"
         }
       ],
       "chat": "https://claude.ai/code/session_01JvsivGPvP4XVjBqZzX5e4u"
