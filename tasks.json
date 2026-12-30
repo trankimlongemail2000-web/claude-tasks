@@ -214,9 +214,13 @@
           "doneAt": "2026-12-26"
         },
         {
-          "title": "Web nhắc khách Đơn đã gửi chưa?",
+          "title": "Thêm dữ liệu máy đang bán cho ChatGPT, Gemini, Claude",
           "status": "done",
-          "doneAt": "2026-12-26"
+          "doneAt": "2026-12-30"
+        },
+        {
+          "title": "Đo lại trợ lý AI có giới thiệu web không (13/01)",
+          "status": "todo"
         }
       ],
       "chat": "https://claude.ai/code/session_01JvsivGPvP4XVjBqZzX5e4u"
