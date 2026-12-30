@@ -204,11 +204,6 @@
           "doneAt": "2026-12-27"
         },
         {
-          "title": "Đưa ô để lại nhu cầu lên web",
-          "status": "done",
-          "doneAt": "2026-12-26"
-        },
-        {
           "title": "Thêm dữ liệu máy đang bán cho ChatGPT, Gemini, Claude",
           "status": "done",
           "doneAt": "2026-12-30"
@@ -224,6 +219,11 @@
         },
         {
           "title": "Thêm 5 bài hỏi đáp cho ChatGPT, Gemini, Claude",
+          "status": "done",
+          "doneAt": "2026-12-30"
+        },
+        {
+          "title": "Nút Hỏi ChatGPT ở trang máy, thêm 2 bài theo đời máy",
           "status": "done",
           "doneAt": "2026-12-30"
         }
