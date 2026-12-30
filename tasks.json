@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-30T05:37:18.893Z",
+  "updated": "2026-12-30T16:54:41.413Z",
   "projects": [
     {
       "id": "trang-bot",
@@ -143,6 +143,10 @@
       "goal": "",
       "due": "",
       "tasks": [
+        {
+          "title": "Sao lưu code web bị chặn: Long chốt 1 chỗ trong CLAUDE.md",
+          "status": "todo"
+        },
         {
           "title": "Đo nút Messenger, trang chủ: xem 11/01, chốt 24/01",
           "status": "todo"
