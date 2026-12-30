@@ -221,6 +221,10 @@
         {
           "title": "Đo lại trợ lý AI có giới thiệu web không (13/01)",
           "status": "todo"
+        },
+        {
+          "title": "Đăng máy sẵn hàng lên Chợ Tốt (đã soạn 20 tin, chờ đăng nhập)",
+          "status": "doing"
         }
       ],
       "chat": "https://claude.ai/code/session_01JvsivGPvP4XVjBqZzX5e4u"
