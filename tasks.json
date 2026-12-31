@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-30T16:54:41.413Z",
+  "updated": "2026-12-31T02:48:04.105Z",
   "projects": [
     {
       "id": "trang-bot",
@@ -30,6 +30,11 @@
         {
           "title": "Theo dõi hội thoại thật, sửa chỗ trả lời kém",
           "status": "doing"
+        },
+        {
+          "title": "Bot biết quà tặng, cần hỏi Long thì im",
+          "status": "done",
+          "doneAt": "2026-12-31"
         },
         {
           "title": "Nút Gửi tin nhắn trên bài Page",
@@ -65,11 +70,6 @@
           "title": "Bot biết đúng máy nào đã bán",
           "status": "done",
           "doneAt": "2026-12-26"
-        },
-        {
-          "title": "Làm tờ QR A4 để quầy, đã giải mã đúng",
-          "status": "done",
-          "doneAt": "2026-12-23"
         }
       ],
       "chat": "https://claude.ai/code/session_01JvsivELTTTmGN694Yx4J7D"
