@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-31T05:29:20.424Z",
+  "updated": "2026-12-31T09:09:40.454Z",
   "projects": [
     {
       "id": "trang-bot",
@@ -144,6 +144,11 @@
       "due": "",
       "tasks": [
         {
+          "title": "Tách nền ảnh mọi máy; máy mới về tự tách nền",
+          "status": "done",
+          "doneAt": "2026-12-31"
+        },
+        {
           "title": "Ô Chưa thấy máy hợp? ở trang chủ, trang máy hết hàng; gợi ý sát giá",
           "status": "done",
           "doneAt": "2026-12-31"
@@ -215,11 +220,6 @@
         },
         {
           "title": "Thêm 5 bài hỏi đáp cho ChatGPT, Gemini, Claude",
-          "status": "done",
-          "doneAt": "2026-12-30"
-        },
-        {
-          "title": "Nút Hỏi ChatGPT ở trang máy, thêm 2 bài theo đời máy",
           "status": "done",
           "doneAt": "2026-12-30"
         },
