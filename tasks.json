@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-31T05:15:32.607Z",
+  "updated": "2026-12-31T05:29:20.424Z",
   "projects": [
     {
       "id": "trang-bot",
@@ -144,8 +144,9 @@
       "due": "",
       "tasks": [
         {
-          "title": "Long chốt: ô Chưa thấy máy hợp? ở trang chủ, trang máy hết hàng",
-          "status": "todo"
+          "title": "Ô Chưa thấy máy hợp? ở trang chủ, trang máy hết hàng; gợi ý sát giá",
+          "status": "done",
+          "doneAt": "2026-12-31"
         },
         {
           "title": "Sửa phép quét sao lưu, đẩy lại code web lên GitHub",
@@ -199,11 +200,6 @@
           "doneAt": "2026-12-30"
         },
         {
-          "title": "Đổi mô tả trang sửa laptop, sau khi đo hạng 28/12",
-          "status": "done",
-          "doneAt": "2026-12-28"
-        },
-        {
           "title": "Thêm dữ liệu máy đang bán cho ChatGPT, Gemini, Claude",
           "status": "done",
           "doneAt": "2026-12-30"
@@ -226,6 +222,10 @@
           "title": "Nút Hỏi ChatGPT ở trang máy, thêm 2 bài theo đời máy",
           "status": "done",
           "doneAt": "2026-12-30"
+        },
+        {
+          "title": "Đo ô nhu cầu, gợi ý sát giá (14/01)",
+          "status": "todo"
         }
       ],
       "chat": "https://claude.ai/code/session_01JvsivGPvP4XVjBqZzX5e4u"
