@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-31T02:48:04.105Z",
+  "updated": "2026-12-31T05:02:05.716Z",
   "projects": [
     {
       "id": "trang-bot",
@@ -144,8 +144,9 @@
       "due": "",
       "tasks": [
         {
-          "title": "Sao lưu code web bị chặn: Long chốt 1 chỗ trong CLAUDE.md",
-          "status": "todo"
+          "title": "Sửa phép quét sao lưu, đẩy lại code web lên GitHub",
+          "status": "done",
+          "doneAt": "2026-12-31"
         },
         {
           "title": "Đo nút Messenger, trang chủ: xem 11/01, chốt 24/01",
@@ -201,11 +202,6 @@
           "title": "Đo lại từ khoá sửa laptop, sửa máy tính (28/12)",
           "status": "done",
           "doneAt": "2026-12-28"
-        },
-        {
-          "title": "Tự sao lưu web mỗi đêm lên GitHub",
-          "status": "done",
-          "doneAt": "2026-12-27"
         },
         {
           "title": "Thêm dữ liệu máy đang bán cho ChatGPT, Gemini, Claude",
