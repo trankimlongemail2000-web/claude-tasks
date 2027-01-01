@@ -85,6 +85,11 @@
       "due": "",
       "tasks": [
         {
+          "title": "App chăm khách: thêm khách Page, khách đổi máy",
+          "status": "done",
+          "doneAt": "2027-01-01"
+        },
+        {
           "title": "App chăm khách trên iPhone",
           "status": "done",
           "doneAt": "2027-01-01"
@@ -121,11 +126,6 @@
         },
         {
           "title": "Soạn tin Marketplace cho các máy còn lại",
-          "status": "done",
-          "doneAt": "2026-12-26"
-        },
-        {
-          "title": "Kho không có máy khách cần: ghi lại, báo Long",
           "status": "done",
           "doneAt": "2026-12-26"
         },
