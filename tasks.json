@@ -1,5 +1,5 @@
 {
-  "updated": "2027-01-01T01:40:06.460Z",
+  "updated": "2027-01-01T09:56:17.737Z",
   "projects": [
     {
       "id": "trang-bot",
@@ -32,6 +32,20 @@
           "status": "doing"
         },
         {
+          "title": "Thử chung app chăm khách với phiên Đăng bài",
+          "status": "doing"
+        },
+        {
+          "title": "Khách Page hỏi rồi im: thẻ trong app chăm khách",
+          "status": "done",
+          "doneAt": "2027-01-01"
+        },
+        {
+          "title": "Bot tự trả lời pin dùng được mấy tiếng",
+          "status": "done",
+          "doneAt": "2027-01-01"
+        },
+        {
           "title": "Bot biết quà tặng, cần hỏi Long thì im",
           "status": "done",
           "doneAt": "2026-12-31"
@@ -58,16 +72,6 @@
         },
         {
           "title": "Tin Telegram báo chủ ngắn gọn",
-          "status": "done",
-          "doneAt": "2026-12-26"
-        },
-        {
-          "title": "Kho không có máy: ghi sổ, báo Long tìm hàng",
-          "status": "done",
-          "doneAt": "2026-12-26"
-        },
-        {
-          "title": "Bot biết đúng máy nào đã bán",
           "status": "done",
           "doneAt": "2026-12-26"
         }
