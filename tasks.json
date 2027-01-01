@@ -81,6 +81,11 @@
       "due": "",
       "tasks": [
         {
+          "title": "Bot nhắc khách hỏi rồi im, Long bấm chọn",
+          "status": "done",
+          "doneAt": "2027-01-01"
+        },
+        {
           "title": "So lượt xem trước/sau khi thêm tên tiệm vào bài",
           "status": "todo",
           "due": "2027-01-06"
@@ -121,11 +126,6 @@
         },
         {
           "title": "Đăng 5 tin Marketplace đợt 2",
-          "status": "done",
-          "doneAt": "2026-12-25"
-        },
-        {
-          "title": "Tránh máy cùng dòng, trùng nhóm huyện",
           "status": "done",
           "doneAt": "2026-12-25"
         }
