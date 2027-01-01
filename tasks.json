@@ -32,8 +32,9 @@
           "status": "doing"
         },
         {
-          "title": "Thử chung app chăm khách với phiên Đăng bài",
-          "status": "doing"
+          "title": "Bấm Gửi trong app: nhắn được khách quá 24 giờ",
+          "status": "done",
+          "doneAt": "2027-01-01"
         },
         {
           "title": "Khách Page hỏi rồi im: thẻ trong app chăm khách",
@@ -67,11 +68,6 @@
         },
         {
           "title": "Bot biết cỡ màn, độ phân giải, cân nặng máy",
-          "status": "done",
-          "doneAt": "2026-12-26"
-        },
-        {
-          "title": "Tin Telegram báo chủ ngắn gọn",
           "status": "done",
           "doneAt": "2026-12-26"
         }
