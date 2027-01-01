@@ -81,6 +81,11 @@
       "due": "",
       "tasks": [
         {
+          "title": "App chăm khách trên iPhone",
+          "status": "done",
+          "doneAt": "2027-01-01"
+        },
+        {
           "title": "Bot nhắc khách hỏi rồi im, Long bấm chọn",
           "status": "done",
           "doneAt": "2027-01-01"
@@ -123,11 +128,6 @@
         {
           "title": "Long chốt: bot tự rep lại khách sau khi hết hạn mức",
           "status": "todo"
-        },
-        {
-          "title": "Đăng 5 tin Marketplace đợt 2",
-          "status": "done",
-          "doneAt": "2026-12-25"
         }
       ],
       "chat": "https://claude.ai/code/session_01JvsivDRjBkKBu6qYwSBBUp",

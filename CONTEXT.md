@@ -62,6 +62,8 @@ Chưa dự án nào có repo riêng cho Đăng bài/Website/Nhóm theo nghĩa "d
 - Tự chạy khi bật máy: Task Scheduler `claude-tasks-runner` → node server.js, nghe 127.0.0.1:8788.
 - Cloudflare: tunnel `trang-bot` (quản lý trên dashboard, cloudflared chạy service bằng token) có route
   `tasks.laptopkontum.com` → `http://127.0.0.1:8788` (thêm 18/12; trước đó hostname rơi sang Vercel, lệnh đi lạc).
+- Cloudflare 01/01/2027 (phiên dang-bai, Long đồng ý): tunnel `trang-bot` thêm route `khach.laptopkontum.com` → `http://127.0.0.1:8796`
+  (app chăm khách của fb-cdp, có đăng nhập; kiểm sống: `/khoe`). Xoá 189 dòng DNS rác, còn 12 dòng. Giữ 2 dòng `*`: `kiemtra` chạy nhờ nó.
 - GET /run = trang xác nhận, POST /run-form = chạy (từ trang), POST /run = JSON (giữ cho tương thích).
 - Runner dùng bản clone RIÊNG `C:\Users\Admin\.claude-tasks-runner` (tự clone), không đụng thư mục claude-tasks dùng chung;
   commit với `-c user.name=Claude` vì máy chưa có git user. Log chỉ ghi khi chạy/lỗi, không ghi lệnh bị từ chối.
