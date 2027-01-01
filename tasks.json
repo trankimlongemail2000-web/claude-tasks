@@ -1,5 +1,5 @@
 {
-  "updated": "2027-01-01T09:56:17.737Z",
+  "updated": "2027-01-01T10:07:08.778Z",
   "projects": [
     {
       "id": "trang-bot",
@@ -143,6 +143,10 @@
       "goal": "",
       "due": "",
       "tasks": [
+        {
+          "title": "Gia hạn chứng chỉ https web, trang khám máy (trước 02/02)",
+          "status": "todo"
+        },
         {
           "title": "Tách nền ảnh mọi máy; máy mới về tự tách nền",
           "status": "done",
