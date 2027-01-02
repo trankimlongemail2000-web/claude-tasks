@@ -1,5 +1,5 @@
 {
-  "updated": "2027-01-01T10:12:03.599Z",
+  "updated": "2027-01-02T10:44:13.381Z",
   "projects": [
     {
       "id": "trang-bot",
@@ -200,11 +200,6 @@
           "status": "todo"
         },
         {
-          "title": "Đưa giao diện mới + nút Lưu ảnh máy lên web",
-          "status": "done",
-          "doneAt": "2026-12-30"
-        },
-        {
           "title": "Thêm dữ liệu máy đang bán cho ChatGPT, Gemini, Claude",
           "status": "done",
           "doneAt": "2026-12-30"
@@ -226,6 +221,11 @@
         {
           "title": "Đo ô nhu cầu, gợi ý sát giá (14/01)",
           "status": "todo"
+        },
+        {
+          "title": "Nút dưới trang trên điện thoại liền mạch khi sang trang",
+          "status": "done",
+          "doneAt": "2027-01-02"
         }
       ],
       "chat": "https://claude.ai/code/session_01JvsivGPvP4XVjBqZzX5e4u"
